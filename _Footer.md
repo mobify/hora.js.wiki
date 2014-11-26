@@ -1,2 +1,2 @@
 **Mobify Research and Development, Inc.**  
-[[Home]] | [Tech Blog](http://www.mobify.com/blog/) | [Insights Blog](http://www.mobify.com/insights/) | [Culture Blog](http://mobifydays.com/) | [Twitter @Mobify](https://twitter.com/#!/Mobify) | [Jobs](http://www.mobify.com/jobs/)
+[Home](http://www.mobify.com) | [Tech Blog](http://www.mobify.com/blog/) | [Insights Blog](http://www.mobify.com/insights/) | [Culture Blog](http://mobifydays.com/) | [Twitter @Mobify](https://twitter.com/#!/Mobify) | [Jobs](http://www.mobify.com/jobs/)
