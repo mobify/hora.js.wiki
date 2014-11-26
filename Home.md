@@ -1,7 +1,7 @@
 # Table of Contents
-* 1. [Getting Started](https://github.com/mobify/hora.js/wiki/Interactions)
- * 1.1. [Installation](https://github.com/mobify/hora.js/wiki/#installation)
- * 1.2. [Adding to Project](https://github.com/mobify/hora.js/wiki/Interactions)
+* 1. [Getting Started](https://github.com/mobify/hora.js/wiki/Getting-Started)
+ * 1.1. [Installation](https://github.com/mobify/hora.js/wiki/Getting-Started#installation)
+ * 1.2. [Adding to Project](https://github.com/mobify/hora.js/wiki/Getting-Started#adding-to-project)
 * 2. [Interactions](https://github.com/mobify/hora.js/wiki/Interactions)
  * 2.1. [Basic Interactions](https://github.com/mobify/hora.js/wiki/Interactions#basic-interactions)
  * 2.2. [Tracking carousel interactions](https://github.com/mobify/hora.js/wiki/Interactions#tracking-carousel-interactions)
