@@ -1,5 +1,6 @@
-[[Home]] 
-[[Getting Started]]
+**[[Home]] **
+
+**[[Getting Started]]**
 
 **[[How To Use]]**
 * [[Hello World!|How-To-Use#wiki-Hello-World]]
@@ -38,7 +39,6 @@
 **[[Plugins & Customization|Plugins]]**
 **[[Operations]]**
 
-**[Javadoc](http://netflix.github.com/Hystrix/javadoc/)**
 **[[FAQ]]**
 
 **[[End-to-End Examples]]**
