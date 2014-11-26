@@ -1,14 +1,19 @@
 # Table of Contents
-* 1. [Getting Started](/mobify/hora.js/wiki/Getting-Started)
- * 1.1. [Installation](/mobify/hora.js/wiki/Getting-Started#installation)
- * 1.2. [Adding to Project](/mobify/hora.js/wiki/Getting-Started#adding-to-project)
-* 2. [Interactions](/mobify/hora.js/wiki/Interactions)
- * 2.1. [Basic Interactions](/mobify/hora.js/wiki/Interactions#basic-interactions)
- * 2.2. [Tracking carousel interactions](/mobify/hora.js/wiki/Interactions#tracking-carousel-interactions)
- * 2.3. [Tracking accordion interactions](/mobify/hora.js/wiki/Interactions#tracking-accordion-interactions)
-* 3. [Transactions](/mobify/hora.js/wiki/Transactions)
- * 3.1. [Sending Transactions](/mobify/hora.js/wiki/Transactions#sending-transactions)
- * 3.2. [Verifying Transaction Requests (using DevTools)](/mobify/hora.js/wiki/Transactions#32-verifying-transaction-requests-using-devtools)
+**1. [Getting Started](/mobify/hora.js/wiki/Getting-Started)**
+
+* 1.1. [Installation](/mobify/hora.js/wiki/Getting-Started#installation)
+* 1.2. [Adding to Project](/mobify/hora.js/wiki/Getting-Started#adding-to-project)
+
+**2. [Interactions](/mobify/hora.js/wiki/Interactions)**
+
+* 2.1. [Basic Interactions](/mobify/hora.js/wiki/Interactions#basic-interactions)
+* 2.2. [Tracking carousel interactions](/mobify/hora.js/wiki/Interactions#tracking-carousel-interactions)
+* 2.3. [Tracking accordion interactions](/mobify/hora.js/wiki/Interactions#tracking-accordion-interactions)
+
+**3. [Transactions](/mobify/hora.js/wiki/Transactions)**
+
+* 3.1. [Sending Transactions](/mobify/hora.js/wiki/Transactions#sending-transactions)
+* 3.2. [Verifying Transaction Requests (using DevTools)](/mobify/hora.js/wiki/Transactions#32-verifying-transaction-requests-using-devtools)
 
 <table>
 <thead>
