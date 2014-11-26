@@ -7,21 +7,6 @@ Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec
 * 1.2. [[Adding to Project|Getting-Started#adding-to-project]]
 * 1.3. [[Supported Features|Getting-Started#supported-features]]
 
-**2. [[API|API]]**
-
-* 2.1. [[Hora.init|API#init]]
-* 2.2. [[Hora.send|API#init]]
-* 2.3. [[Hora.proxyClassicAnalytics|API#init]]
-* 2.4. [[Hora.proxyUniversalAnalytics|API#init]]
-* 2.5. [[Hora.orientation|API#init]]
- * 2.5.1. [[Hora.orientation.change|API#init]]
-* 2.6. [[Hora.carousel|API#carousel]]
- * 2.6.1. [[Hora.carousel.load|API#carousel]]
- * 2.6.2. [[Hora.carousel.swipe|API#carousel]]
- * 2.6.3. [[Hora.carousel.zoom|API#carousel]]
- * 2.6.4. [[Hora.carousel.slideClick|API#carousel]]
- * 2.6.5. [[Hora.carousel.arrowClick|API#carousel]]
-
 **2. [[Interactions|Interactions]]**
 
 * 2.1. [[Basic Interactions|Interactions#basic-interactions]]
@@ -45,6 +30,21 @@ Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec
 **5. [[Insights|Insights]]**
 
 * 5.1. [[Questions|Insights#questions]]
+
+**6. [[API|API]]**
+
+* 6.1. [[Hora.init|API#init]]
+* 6.6. [[Hora.send|API#init]]
+* 6.3. [[Hora.proxyClassicAnalytics|API#init]]
+* 6.4. [[Hora.proxyUniversalAnalytics|API#init]]
+* 6.5. [[Hora.orientation|API#init]]
+ * 6.5.1. [[Hora.orientation.change|API#init]]
+* 6.6. [[Hora.carousel|API#carousel]]
+ * 6.6.1. [[Hora.carousel.load|API#carousel]]
+ * 6.6.2. [[Hora.carousel.swipe|API#carousel]]
+ * 6.6.3. [[Hora.carousel.zoom|API#carousel]]
+ * 6.6.4. [[Hora.carousel.slideClick|API#carousel]]
+ * 6.6.5. [[Hora.carousel.arrowClick|API#carousel]]
 
 Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
 
