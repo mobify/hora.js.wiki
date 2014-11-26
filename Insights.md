@@ -92,8 +92,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.color.change('PDP');</td>
-
             <td><span>Not Implemented</span></td>
         </tr>
 
