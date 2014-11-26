@@ -32,12 +32,6 @@
 
             <th>
                 <div>
-                    Code Example
-                </div>
-            </th>
-
-            <th>
-                <div>
                     Comments
                 </div>
             </th>
@@ -54,10 +48,6 @@
             Portrait to Landscape</span></td>
 
             <td>N</td>
-
-            <td>
-                <p>Hora.orientation.change('Landscape to Portrait');</p>
-            </td>
 
             <td>&nbsp;</td>
         </tr>
@@ -76,13 +66,6 @@
 
             <td>Y</td>
 
-            <td>
-                <p><span>Hora</span>.carousel.swipe('Home',&nbsp;'Slide
-                #1');<br>
-                <span><span>Hora</span>.carousel.zoom('PDP',&nbsp;'Slide
-                #2');</span>&nbsp;</p>
-            </td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -96,11 +79,6 @@
             <td>1 Total</td>
 
             <td>N, Y</td>
-
-            <td><span>Hora</span>.carousel.load('Home',&nbsp;'5
-            Total');<br>
-            <span>Hora</span>.carousel.viewAllItems('PDP',&nbsp;'5
-            Total');&nbsp;</td>
 
             <td>&nbsp;</td>
         </tr>
@@ -128,8 +106,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.quantity.change('PDP');&nbsp;</td>
-
             <td><span>Not Implemented</span></td>
         </tr>
 
@@ -142,8 +118,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.size.change('PDP');&nbsp;&nbsp;</td>
-
             <td><span>Not Implemented</span></td>
         </tr>
 
@@ -155,11 +129,6 @@
             <td>(content title)</td>
 
             <td>Y</td>
-
-            <td><span>Hora</span>.scroll.down();<br>
-            <span>Hora</span>.scroll.up();<br>
-            <span>Hora</span>.scroll.bottom('PLP Product Grid');&nbsp;<br>
-            <span>Hora</span>.scroll.bottom('Page');&nbsp;</td>
 
             <td>Not Implemented</td>
         </tr>
@@ -174,30 +143,6 @@
 
             <td>N</td>
 
-            <td>
-                <pre>
-<span style=
-"color: rgb(0,0,0);"><span>Hora</span>.error.unsuccessfulAddToCart</span><span style="color: rgb(102,102,0);">(</span><span style="color: rgb(0,136,0);">'Out of Stock'</span><span style="color: rgb(102,102,0);">);</span>
-</pre>
-                <pre>
-<span style=
-"color: rgb(0,0,0);"><span>Hora</span>.error.unsuccessfulPlaceOrder</span><span style="color: rgb(102,102,0);">(</span><span style="color: rgb(0,136,0);">'Invalid Email Address'</span><span style="color: rgb(102,102,0);">);<br></span>
-</pre>
-                <pre>
-<span style=
-"color: rgb(0,0,0);"><span>Hora</span>.error.console</span><span style=
-"color: rgb(102,102,0);">(</span><span style=
-"color: rgb(0,136,0);">'Undefined x variable'</span><span style=
-"color: rgb(102,102,0);">);</span>
-</pre>
-                <pre>
-<span style=
-"color: rgb(0,0,0);"><span>Hora</span>.error.alert</span><span style=
-"color: rgb(102,102,0);">(</span><span style=
-"color: rgb(102,102,0);">);<br></span>
-</pre>
-            </td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -209,11 +154,6 @@
             <td>(url)</td>
 
             <td>&nbsp;</td>
-
-            <td><span>Hora</span>.error.pageNotFound<span style=
-            "color: rgb(102,102,0);">(</span><span style=
-            "color: rgb(102,102,0);"><span style=
-            "color: rgb(0,136,0);">window.location.href</span></span><span style="color: rgb(102,102,0);">);</span></td>
 
             <td>&nbsp;</td>
         </tr>
@@ -231,23 +171,6 @@
 
             <td>Y</td>
 
-            <td>
-                <pre>
-<span style=
-"color: rgb(0,0,0);"><span>Hora</span>.sidebar.open</span><span style=
-"color: rgb(102,102,0);">(</span><span style=
-"color: rgb(0,136,0);">'Primary'</span><span style=
-"color: rgb(102,102,0);">);</span>
-</pre>
-                <pre>
-<span style=
-"color: rgb(0,0,0);"><span>Hora</span>.sidebar.close</span><span style=
-"color: rgb(102,102,0);">(</span><span style=
-"color: rgb(0,136,0);">'Primary'</span><span style=
-"color: rgb(102,102,0);">);</span>
-</pre>
-            </td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -261,17 +184,6 @@
             <td>&nbsp;</td>
 
             <td>Y</td>
-
-            <td><span style=
-            "color: rgb(0,0,0);"><span>Hora</span>.cart.addItem</span><span style="color: rgb(102,102,0);"><span>(<span style="color: rgb(0,136,0);">'Product
-            title'</span></span></span><span style=
-            "color: rgb(102,102,0);">);<br>
-            <span style=
-            "color: rgb(0,0,0);"><span>Hora</span>.cart.removeItem</span><span>(<span style="color: rgb(0,136,0);">'Product
-            title'</span></span><span>);<br>
-            <span style=
-            "color: rgb(0,0,0);"><span>Hora</span>.cart.addItemAfterViewAllCarouselItems</span><span>(<span style="color: rgb(0,136,0);">'Product
-            title'</span></span><span>);</span>&nbsp;</span></span></td>
 
             <td>&nbsp;</td>
         </tr>
@@ -288,8 +200,6 @@
             <td>Y</td>
 
             <td>&nbsp;</td>
-
-            <td>&nbsp;</td>
         </tr>
 
         <tr>
@@ -303,15 +213,6 @@
 
             <td>Y</td>
 
-            <td><span style=
-            "color: rgb(0,0,0);"><span>Hora</span>.minicart.toggle</span><span style="color: rgb(102,102,0);">(</span><span style="color: rgb(102,102,0);">);<br>
-
-            <span style=
-            "color: rgb(0,0,0);"><span>Hora</span>.minicart.enableEdit</span><span>(</span><span>);<br>
-
-            <span style=
-            "color: rgb(0,0,0);"><span>Hora</span>.minicart.disableEdit</span><span>(</span><span>);</span></span></span></td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -323,13 +224,6 @@
             <td>Increase, Decrease</td>
 
             <td>Y</td>
-
-            <td>
-                <p><span style=
-                "color: rgb(0,0,0);"><span>Hora</span>.minicart.changeQuantity</span><span style="color: rgb(102,102,0);">('Increase'</span><span style="color: rgb(102,102,0);">);
-                -&gt; <span>Hora</span>.quantity.change('Mini-Cart',
-                'Increase');</span></p>
-            </td>
 
             <td>&nbsp;</td>
         </tr>
@@ -345,8 +239,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.filters.toggle('PLP');&nbsp;</td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -361,8 +253,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.filters.change('PLP', 'Size', '7');</td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -374,8 +264,6 @@
             <td>&nbsp;</td>
 
             <td>Y</td>
-
-            <td><span>Hora</span>.search.toggle();</td>
 
             <td>&nbsp;</td>
         </tr>
@@ -389,8 +277,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.backToTop.click();</td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -402,8 +288,6 @@
             <td>&nbsp;</td>
 
             <td>Y</td>
-
-            <td><span>Hora</span>.breadcrumb.interact();</td>
 
             <td>&nbsp;</td>
         </tr>
@@ -417,8 +301,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.newsletter.interact();</td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -430,8 +312,6 @@
             <td>&nbsp;</td>
 
             <td>Y</td>
-
-            <td><span>Hora</span>.footer.interact();</td>
 
             <td>&nbsp;</td>
         </tr>
@@ -445,8 +325,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.pagination.interact();</td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -458,8 +336,6 @@
             <td>&nbsp;</td>
 
             <td>Y</td>
-
-            <td><span>Hora</span>.sizeGuide.open();</td>
 
             <td>&nbsp;</td>
         </tr>
@@ -473,8 +349,6 @@
 
             <td>Y</td>
 
-            <td><span>Hora</span>.emailFriend.open();</td>
-
             <td>&nbsp;</td>
         </tr>
 
@@ -486,8 +360,6 @@
             <td>&nbsp;</td>
 
             <td>Y</td>
-
-            <td><span>Hora</span>.emailMeBack.open();</td>
 
             <td>&nbsp;</td>
         </tr>
@@ -503,13 +375,6 @@
 
             <td>Y</td>
 
-            <td>
-                <p><span>Hora</span>.navigation.clickTopNav('Pants');</p>
-
-                <p><span>Hora</span>.navigation.clickHamburger('Contact
-                Us');</p>
-            </td>
-
             <td>Not implemented</td>
         </tr>
 
@@ -524,12 +389,6 @@
 
             <td>N</td>
 
-            <td>
-                <p><span>Hora</span>.productView.change('PLP List');</p>
-
-                <p><span>Hora</span>.productView.change('PLP Grid');</p>
-            </td>
-
             <td>Not implemented</td>
         </tr>
 
@@ -543,13 +402,6 @@
 
             <td>N</td>
 
-            <td>
-                <p><span>Hora</span>.reviews.scroll();</p>
-
-                <p><span>Hora</span>.reviews.read('60 seconds');<br>
-                <span>Hora</span>.reviews.click();&nbsp;</p>
-            </td>
-
             <td>Not implemented</td>
         </tr>
 
@@ -562,15 +414,6 @@
 
             <td>Y</td>
 
-            <td>
-                <pre>
-&nbsp;<span>Hora</span>.checkout.start('<span>Click from Cart'</span>);
-</pre>
-                <pre>
-<span>Hora</span>.checkout.start('<span>Click from Mini-Cart'</span>);
-</pre>
-            </td>
-
             <td>Not Implemented</td>
         </tr>
 
@@ -582,13 +425,6 @@
             <td>Line 1, Line 2, Line 3</td>
 
             <td>Y</td>
-
-            <td>
-                <pre>
-<span style=
-"color: rgb(0,0,0);"><span>Hora</span>.checkout.fillInAddress</span><span style="color: rgb(102,102,0);">(</span><span style="color: rgb(0,136,0);">'Line 2</span><span style="color: rgb(0,136,0);">'</span><span style="color: rgb(102,102,0);">);</span>
-</pre>
-            </td>
 
             <td>Not Implemented</td>
         </tr>
@@ -603,20 +439,7 @@
 
             <td>Y</td>
 
-            <td>
-                <pre>
-<span><span style=
-"color: rgb(0,0,0);"><span>Hora</span>.checkout.sameBillingAndShipping(</span><span><span style="color: rgb(0,136,0);">true</span></span></span><span style="color: rgb(102,102,0);">);</span>
-</pre>
-            </td>
-
             <td>&nbsp;</td>
         </tr>
     </tbody>
 </table>
-
-To get the HTML for this table from Confluence, inspect the table in Chrome and select the TABLE element and run this code:
-```
-$($0).find('*').removeAttr('class').removeAttr('data-column').removeAttr('colspan')
-```
-Then beautify the resulting HTML and paste into here.
