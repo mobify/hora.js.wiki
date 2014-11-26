@@ -6,7 +6,20 @@ Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec
 * 1.1. [[Installation|Getting-Started#installation]]
 * 1.2. [[Adding to Project|Getting-Started#adding-to-project]]
 * 1.3. [[Supported Features|Getting-Started#supported-features]]
-* 1.4. [[API|Getting-Started#api]]
+
+**2. [[API|API]]**
+**2.1. [[Hora.init|API#init]]**
+**2.2. [[Hora.send|API#init]]**
+**2.3. [[Hora.proxyClassicAnalytics|API#init]]**
+**2.4. [[Hora.proxyUniversalAnalytics|API#init]]**
+**2.5. [[Hora.orientation|API#init]]**
+**2.5.1. [[Hora.orientation.change|API#init]]**
+**2.6. [[Hora.carousel|API#carousel]]**
+**2.6.1. [[Hora.carousel.load|API#carousel]]**
+**2.6.2. [[Hora.carousel.swipe|API#carousel]]**
+**2.6.3. [[Hora.carousel.zoom|API#carousel]]**
+**2.6.4. [[Hora.carousel.slideClick|API#carousel]]**
+**2.6.5. [[Hora.carousel.arrowClick|API#carousel]]**
 
 **2. [[Interactions|Interactions]]**
 
