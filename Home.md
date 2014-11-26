@@ -23,9 +23,10 @@ Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec
 **4. [[Analytics|Analytics]]**
 
 * 4.1. [[Getting Started|Analytics#current-events]]
-* 4.2. [[Dashboard|Analytics#dashboard]]
-* 4.3. [[Current Events|Analytics#current-events]]
-* 4.4. [[Current Segments|Analytics#current-segments]]
+* 4.2. [[Download Package|Getting-Started#download]]
+* 4.3. [[Dashboard|Analytics#dashboard]]
+* 4.4. [[Current Events|Analytics#current-events]]
+* 4.5. [[Current Segments|Analytics#current-segments]]
 
 **5. [[Insights|Insights]]**
 
