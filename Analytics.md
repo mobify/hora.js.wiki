@@ -1,3 +1,11 @@
+## Getting Started
+
+When you've installed Hora.js and start trigger events, the data is sent to Google Analytics. If you have a high traffic website, you should be able to see the events coming in immediately under the **Real-Time -> Events** area.
+
+## Download Package
+
+In order to get started analyzing the data, click this link to import the up-to-date dashboard and segments into your Google Analytics project: [https://www.google.com/analytics/web/template?uid=Ah537vCBSW6tNLDi_yAy6A](https://www.google.com/analytics/web/template?uid=Ah537vCBSW6tNLDi_yAy6A)
+
 ## Current Events
 
 
