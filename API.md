@@ -1,12 +1,12 @@
-## Hora.init
+### Hora.init
 
 Initializes Hora and and sets up implicitly tracked events (eg. `Hora.orientation.change()`, `Hora.scroll.bottom(document)`).
 
-## Hora.send
+### Hora.send
 
 Primary method for sending events through to Mobify Analytics.
 
-## Hora.carousel
+### Hora.carousel
 
 Container providing methods for sending carousel events.
 
