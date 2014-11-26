@@ -10,7 +10,7 @@
 * 2.2. [[Tracking carousel interactions|Interactions#tracking-carousel-interactions]]
 * 2.3. [[Tracking accordion interactions|Interactions#tracking-accordion-interactions]]
 
-**3. [[Transactions|Transactions)**
+**3. [[Transactions|Transactions]]**
 
 * 3.1. [[Sending Transactions|Transactions#sending-transactions]]
 * 3.2. [[Verifying Transaction Requests (using DevTools)|Transactions#32-verifying-transaction-requests-using-devtools]]
