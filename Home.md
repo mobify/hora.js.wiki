@@ -33,14 +33,14 @@ Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec
 
 **6. [[API|API]]**
 
-* 6.1. [[Hora.init|API#init]]
-* 6.6. [[Hora.send|API#init]]
-* 6.3. [[Hora.proxyClassicAnalytics|API#init]]
+* 6.1. [[Hora.init|API#horainit]]
+* 6.6. [[Hora.send|API#horasend]]
+* 6.3. [[Hora.proxyClassicAnalytics|API#horaproxyclassicanalytics]]
 * 6.4. [[Hora.proxyUniversalAnalytics|API#init]]
 * 6.5. [[Hora.orientation|API#init]]
  * 6.5.1. [[Hora.orientation.change|API#init]]
-* 6.6. [[Hora.carousel|API#carousel]]
- * 6.6.1. [[Hora.carousel.load|API#carousel]]
+* 6.6. [[Hora.carousel|API#horacarousel]]
+ * 6.6.1. [[Hora.carousel.load|API#horacarouselload]]
  * 6.6.2. [[Hora.carousel.swipe|API#carousel]]
  * 6.6.3. [[Hora.carousel.zoom|API#carousel]]
  * 6.6.4. [[Hora.carousel.slideClick|API#carousel]]
