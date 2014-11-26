@@ -614,3 +614,9 @@
         </tr>
     </tbody>
 </table>
+
+To get the HTML for this table from Confluence, inspect the table in Chrome and select the TABLE element and run this code:
+```
+$($0).find('*').removeAttr('class').removeAttr('data-column').removeAttr('colspan')
+```
+Then beautify the resulting HTML and paste into here.
