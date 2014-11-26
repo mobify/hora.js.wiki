@@ -8,3 +8,4 @@
  * 2.3. [Tracking accordion interactions](/mobify/hora.js/wiki/Interactions#tracking-accordion-interactions)
 * 3. [Transactions](/mobify/hora.js/wiki/Transactions)
  * 3.1. [Sending Transactions](/mobify/hora.js/wiki/Transactions#sending-transactions)
+ * 3.2. [Verifying Transaction Requests (using DevTools)](/mobify/hora.js/wiki/Transactions#32-verifying-transaction-requests-using-devtools)
