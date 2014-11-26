@@ -3,6 +3,8 @@
 
 * 1.1. [[Installation|Getting-Started#installation]]
 * 1.2. [[Adding to Project|Getting-Started#adding-to-project]]
+* 1.3. [[Supported Features|Getting-Started#supported-features]]
+* 1.4. [[API|Getting-Started#api]]
 
 **2. [[Interactions|Interactions]]**
 
@@ -14,6 +16,18 @@
 
 * 3.1. [[Sending Transactions|Transactions#sending-transactions]]
 * 3.2. [[Verifying Transaction Requests (using DevTools)|Transactions#32-verifying-transaction-requests-using-devtools]]
+
+
+**4. [[Analytics|Analytics]]**
+
+* 4.1. [[Getting Started|Analytics#current-events]]
+* 4.2. [[Dashboard|Analytics#dashboard]]
+* 4.3. [[Current Events|Analytics#current-events]]
+* 4.4. [[Current Segments|Analytics#current-segments]]
+
+**5. [[Insights|Insights]]**
+
+* 5.1. [[Questions|Insights#questions]]
 
 <table>
 <thead>
