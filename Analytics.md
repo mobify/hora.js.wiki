@@ -19,6 +19,28 @@ It should look similar to this: ![dashboard](https://dl.dropboxusercontent.com/s
 **Revenue:** Compare this to sessions to determine if one of the segments has higher revenue pull.
 **Sessions by Browser:** Use this to determine if the results are due to a better user experience on a particular browser or device.
 
+## Current Segments
+
+In Google Analytics, you can apply one or more of these segments to compare data in any of the audience views. We suggest **Audience -> Overview**.
+
+* Insights - PDP
+* Insights - PDP - Carousel Interaction
+* Insights - PLP - Filters Interaction
+* Insights - PDP - Add to Cart
+* Insights - Open Share
+* Insights - Open Share - Before Add to Cart
+* Insights - Open Share - After Add to Cart
+* Insights - Global - Sidebar - Opened
+* Insights - PDP - Read Reviews
+* Insights - PDP - Secondary Information
+* Insights - Checkout - With Secondary Information
+* Insights - Checkout - Without Secondary Information
+* Insights - Checkout - With Touch Interactions
+* Insights - Checkout - Without Touch Interactions
+* Insights - Desktop Served As Tablet
+* Insights - Mobile Served As Tablet
+
+
 ## Current Events
 
 
