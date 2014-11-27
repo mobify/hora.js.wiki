@@ -40,7 +40,7 @@ Hora.js is a convenient and simple wrapper for sending Mobify Analytics events (
 **6. [[API|API]]**
 
 * 6.1. [[init|API#horainit]]
-* 6.6. [[send|API#horasend]]
+* 6.2. [[send|API#horasend]]
 * 6.3. [[proxyClassicAnalytics|API#horaproxyclassicanalytics]]
 * 6.4. [[proxyUniversalAnalytics|API#horaproxyuniversalanalytics]]
 * 6.5. [[orientation|API#horaorientation]]
