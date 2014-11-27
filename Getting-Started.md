@@ -1,23 +1,17 @@
 ## 1.1. Installation
 
-Hora is used as a Bower component. It can be added to your bower.json like this:
-
-```js
-"hora": "mobify/hora"
-```
-
-Then run:
+Hora can be installed via Bower:
 
 ```cli
-$ [sudo] bower install
+$ [sudo] bower install hora.js --save
 ```
 
 ## 1.2. Adding to Project
 
-Now that you've installed Hora, lets create a shortcut for it in your `assets/js/ui/config.js` file by adding this:
+Now that you've installed Hora, lets create an alias for it in your `assets/js/ui/config.js` file by adding this:
 
 ```js
-'hora': '../../../bower_components/hora/src/hora',
+'hora': '../../../bower_components/hora.js/dist/hora.min',
 ```
 
 Include 'hora' in your `main.js` dependency list.
