@@ -6,6 +6,19 @@ When you've installed Hora.js and start trigger events, the data is sent to Goog
 
 In order to get started analyzing the data, click this link to import the up-to-date dashboard and segments into your Google Analytics project: [https://www.google.com/analytics/web/template?uid=Ah537vCBSW6tNLDi_yAy6A](https://www.google.com/analytics/web/template?uid=Ah537vCBSW6tNLDi_yAy6A)
 
+## Dashboard
+
+In Google Analytics, Open **Dashboards -> Private -> Insights**. Here you will see the custom dashboard we've come up (and more may be coming). You can now the desired segments to the view, listed under 'Insights'. Let's try one!
+
+Choose these two segments: "Insights - Checkout - With Secondary Information" and "Insights - Checkout - Without Secondary Information". Choose the date range, for example Nov 20, 2014 - Nov 25, 2014.
+
+It should look similar to this: ![dashboard](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/icz1-f_r.png)
+
+**Ecommerce Conversion Rate:** Use this to compare conversions.
+**Sessions:** Use this to determine popularity.
+**Revenue:** Compare this to sessions to determine if one of the segments has higher revenue pull.
+**Sessions by Browser:** Use this to determine if the results are due to a better user experience on a particular browser or device.
+
 ## Current Events
 
 
