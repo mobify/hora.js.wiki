@@ -4,7 +4,14 @@ Initializes Hora and and sets up implicitly tracked events (eg. `Hora.orientatio
 
 ### Hora.send
 
+> Hora.send(n1 ... nx)
 Primary method for sending events through to Mobify Analytics.
+
+```js
+Hora.send('Carousel - ' + title, 'swipe', 'Slide #' + currentSlide);
+Hora.send('Carousel - ' + title, 'load', totalSlides + '', NON_INTERACTION);
+Hora.send('Orientation Change', data, NON_INTERACTION);
+```
 
 ### Hora.carousel
 
@@ -12,44 +19,41 @@ Container providing methods for sending carousel events.
 
 ### Hora.carousel.load
 
-Hora.carousel.load(title, totalSlides)  ⇒ null
+> Hora.carousel.load(title, totalSlides)  ⇒ null
 
-Traverse upwards from the current element to find the first element that matches the selector. If context node is given, consider only elements that are its descendants. This method is similar to parents(selector), but it only returns the first ancestor matched.
-
-If a Zepto collection or element is given, the resulting element will have to match one of the given elements instead of a selector.
+Signifies that the carousel has been loaded. 
 
 ```js
-var input = $('input[type=text]')
-input.closest('form')
-```
+var $productGallery = $('.js-productDetail__gallery');
 
+var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+    ...
+});
+
+Wiretap.carousel.load('PDP', $productGallery.find('.js-scooch-item').length);
+```
 
 ### Hora.carousel.swipe
 
-Hora.carousel.swipe(title, currentSlide)  ⇒ null
+> Hora.carousel.swipe(title, currentSlide)  ⇒ null
 
-Traverse upwards from the current element to find the first element that matches the selector. If context node is given, consider only elements that are its descendants. This method is similar to parents(selector), but it only returns the first ancestor matched.
-
-If a Zepto collection or element is given, the resulting element will have to match one of the given elements instead of a selector.
+Triggered when a carousel item has slid.
 
 ```js
-var input = $('input[type=text]')
-input.closest('form')
+var $productGallery = $('.js-productDetail__gallery');
+
+var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+    ...
+});
+
+$productGallery.on('afterSlide', function(e, oldIdx, newIdx) {
+    Wiretap.carousel.swipe('PDP', newIdx);
+});
 ```
 
 
 
 
-
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
-
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
-
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
-
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
-
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
 
 Hora.setup - Explicit - Initializes Hora and sets up implicitly tracked events: Hora.orientationChange, Hora.scrollToBottom.
 Hora.proxyClassicAnalytics - Explicit - Will capture classic Google Analytics calls and record them as custom events in GA
