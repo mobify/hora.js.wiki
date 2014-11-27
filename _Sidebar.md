@@ -1,7 +1,5 @@
 **[[Home]]**
 
-**[[Getting Started]]**
-
 ## Table of Contents
 **1. [[Getting Started]]**
 
@@ -47,9 +45,3 @@
  * 6.6.3. [[Hora.carousel.zoom|API#carousel]]
  * 6.6.4. [[Hora.carousel.slideClick|API#carousel]]
  * 6.6.5. [[Hora.carousel.arrowClick|API#carousel]]
-
-**[[Dashboard|Dashboard]]**
-**[[Metrics & Monitoring|Metrics-and-Monitoring]]**
-**[[Plugins & Customization|Plugins]]**
-
-**[[FAQ]]**
