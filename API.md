@@ -556,17 +556,6 @@ Hora.error.alert(message);
 
 Container providing methods for sending scroll events.
 
-### Hora.scroll.down
-
-> Hora.scroll.down(title = null)  ⇒ null
-> title = PLP
-
-Triggered when a scroll down happens.
-
-```js
-Hora.scroll.down('PLP');
-```
-
 ### Hora.scroll.up
 
 > Hora.scroll.up(title = null)  ⇒ null
@@ -576,6 +565,17 @@ Triggered when a scroll up happens.
 
 ```js
 Hora.scroll.up('PLP');
+```
+
+### Hora.scroll.down
+
+> Hora.scroll.down(title = null)  ⇒ null
+> title = PLP
+
+Triggered when a scroll down happens.
+
+```js
+Hora.scroll.down('PLP');
 ```
 
 ### Hora.scroll.top
@@ -704,3 +704,4 @@ Triggered when the reviews have been read.
 ```js
 Hora.reviews.read('PLP');
 ```
+
