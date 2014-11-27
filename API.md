@@ -4,13 +4,53 @@ Initializes Hora and and sets up implicitly tracked events (eg. `Hora.orientatio
 
 ### Hora.send
 
-> Hora.send(n1 ... nx)
+> Hora.send(N1 ... Nx)
 Primary method for sending events through to Mobify Analytics.
 
 ```js
 Hora.send('Carousel - ' + title, 'swipe', 'Slide #' + currentSlide);
 Hora.send('Carousel - ' + title, 'load', totalSlides + '', NON_INTERACTION);
 Hora.send('Orientation Change', data, NON_INTERACTION);
+```
+
+### Hora.proxyClassicAnalytics
+
+> Hora.proxyClassicAnalytics()  ⇒ null
+
+Will capture classic Google Analytics calls and send them as custom events in Google Analytics.
+
+```js
+Hora.proxyClassicAnalytics();
+```
+
+### Hora.proxyUniversalAnalytics
+
+> Hora.proxyUniversalAnalytics()  ⇒ null
+
+Will capture Universal Google Analytics calls and send them as custom events in Google Analytics. Primarily useful for proxying transaction events to Mobify.
+
+**Note:** We only allow the following events: require, provide, send, ec:setAction, ec:addProduct
+
+```js
+Hora.proxyUniversalAnalytics();
+```
+
+### Hora.orientation
+
+Container providing methods for sending orientation events.
+
+### Hora.orientation.change (implicit)
+
+> Hora.orientation.change(title)  ⇒ null
+
+Signifies that the orientation has been changed. 
+
+**Note:** This is automatically set up by Hora.js when you run `Hora.init`.
+
+```js
+$(window).on('orientationchange', function() {
+    Wiretap.orientation.change();
+});
 ```
 
 ### Hora.carousel
@@ -51,25 +91,317 @@ $productGallery.on('afterSlide', function(e, oldIdx, newIdx) {
 });
 ```
 
+### Hora.carousel.zoom
 
+> Hora.carousel.zoom(title, currentSlide)  ⇒ null
 
+Triggered when a carousel item has been zoomed.
 
+```js
+var $productGallery = $('.js-productDetail__gallery');
 
-Hora.setup - Explicit - Initializes Hora and sets up implicitly tracked events: Hora.orientationChange, Hora.scrollToBottom.
-Hora.proxyClassicAnalytics - Explicit - Will capture classic Google Analytics calls and record them as custom events in GA
-Hora.orientationChange - Implicit - Tracks when the orientation has been changed
-Hora.carouselSwipe - Explicit - [title, currentSlide] - Tracks carousel slides, the first time it's swiped, and when all slides have been viewed.
-Hora.carouselLoad - Explicit - [title, totalSlides] - Tracks when the carousel is first setup and is required for other carousel events to work.
-Hora.carouselZoom - Explicit - [title, currentSlide] - Tracks image zooms inside the carousel.
-Hora.carouselSlideClick - Explicit - [title, currentSlide] - Tracks click events on the slide.
-Hora.carouselArrowClick - Explicit - [title, currentSlide, direction] - Tracks left/right arrow clicks.
+var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+    ...
+});
+
+$productGallery.find('.js-scooch-item a').each(function() {
+    var magnifik = new window.Mobify.UI.Magnifik(this, {
+        ...
+    });
+
+    magnifik.$element.bind('magnifik:open', function() {
+        var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
+
+        Wiretap.carousel.zoom('PDP', currentSlide);
+    });
+});
+```
+
+### Hora.carousel.slideClick
+
+> Hora.carousel.zoom(title, currentSlide)  ⇒ null
+
+Triggered when a carousel item has been clicked.
+
+```js
+var $productGallery = $('.js-productDetail__gallery');
+
+var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+    ...
+});
+
+$productGallery.find('.js-scooch-item a').on('touchstart', function() {
+    var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
+
+    Wiretap.carousel.slideClick('PDP', currentSlide);
+});
+```
+
+### Hora.carousel.arrowClick
+
+> Hora.carousel.arrowClick(title, currentSlide, direction)  ⇒ null
+
+Triggered when a carousel item has been clicked.
+
+```js
+var $productGallery = $('.js-productDetail__gallery');
+
+var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+    ...
+});
+
+$productGallery.find('a.js-prev, a.js-next').on('touchstart', function() {
+    var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
+    var direction = $(this).hasClass('js-next') ? 'next' : 'prev';
+
+    Wiretap.carousel.arrowClick('PDP', currentSlide, direction);
+});
+```
+
+### Hora.carousel.arrowClick
+
+> Hora.carousel.arrowClick(title, currentSlide, direction)  ⇒ null
+
+Triggered when a carousel item has been clicked.
+
+```js
+var $productGallery = $('.js-productDetail__gallery');
+
+var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+    ...
+});
+
+$productGallery.find('a.js-prev, a.js-next').on('touchstart', function() {
+    var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
+    var direction = $(this).hasClass('js-next') ? 'next' : 'prev';
+
+    Wiretap.carousel.arrowClick('PDP', currentSlide, direction);
+});
+```
+
+### Hora.cart
+
+Container providing methods for sending cart events.
+
+### Hora.cart.addItem
+
+> Hora.cart.addItem(position = null)  ⇒ null
+> position = Fixed Click from PDP, Fixed Click from PLP, Fixed Click from Cart, Static Click from PDP, Static Click from PLP, Static Click from Cart, Click from Mini-Cart
+
+Triggered when a cart item has been added. 
+
+**Note:** If there are carousels setup, and all slides have been viewed, this will send an "Cart > Add Item After View All Carousel Items" event. Otherwise it will send a "Cart > Add Item" event.
+
+```js
+Ply.core.listen('addToCart', function() {
+    Wiretap.cart.addItem();
+});
+```
+
+### Hora.cart.removeItem
+
+> Hora.cart.removeItem(position = null)  ⇒ null
+> position = Fixed Click from PDP, Fixed Click from PLP, Fixed Click from Cart, Static Click from PDP, Static Click from PLP, Static Click from Cart, Click from Mini-Cart
+
+Triggered when a cart item has been removed. 
+
+**Note:** If there are carousels setup, and all slides have been viewed, this will send an "Cart > Add Item After View All Carousel Items" event. Otherwise it will send a "Cart > Add Item" event.
+
+```js
+Ply.core.listen('removeFromCart', function() {
+    Wiretap.cart.removeItem();
+});
+```
+
+### Hora.minicart
+
+Container providing methods for sending mini-cart events.
+
+### Hora.minicart.toggle
+
+> Hora.minicart.toggle()  ⇒ null
+
+Triggered when the mini-cart has been toggled (shown/hidden).
+
+```js
+$('.js-mini-cart__toggle').click(function() {
+    Wiretap.minicart.toggle();
+});
+```
+
+Container providing methods for sending mini-cart events.
+
+### Hora.minicart.enableEdit
+
+> Hora.minicart.enableEdit()  ⇒ null
+
+Triggered when the mini-cart editing has been enabled.
+
+```js
+Ply.core.listen('cartEditEnabled', function() {
+    Wiretap.minicart.enableEdit();
+});
+```
+
+### Hora.minicart.disableEdit
+
+> Hora.minicart.disableEdit()  ⇒ null
+
+Triggered when the mini-cart editing has been disabled.
+
+```js
+Ply.core.listen('cartEditDisabled', function() {
+    Wiretap.minicart.enableEdit();
+});
+```
+
+### Hora.minicart.changeQuantity
+
+> Hora.minicart.changeQuantity()  ⇒ null
+> type = Increase, Decrease
+
+Triggered when the mini-cart item quantity has been changed.
+
+```js
+Ply.core.listen('quantityChanged', function() {
+    var type = newQuantity > oldQuantity ? 'Increase' : 'Decrease';
+
+    Wiretap.minicart.changeQuantity(type);
+});
+```
+
+### Hora.search
+
+Container providing methods for sending search events.
+
+### Hora.search.toggle
+
+Container providing methods for sending search events.
+
+> Hora.search.toggle()  ⇒ null
+
+Triggered when the search has been toggled (shown/hidden).
+
+```js
+$('.js-toggle-search').click(function() {
+    Wiretap.search.toggle();
+});
+```
+
+### Hora.newsletter
+
+Container providing methods for sending newsletter events.
+
+### Hora.newsletter.interact
+
+> Hora.newsletter.interact()  ⇒ null
+
+Triggered when the newsletter has been interacted with anywhere.
+
+```js
+$('.c-newsletter').click(function() {
+    Wiretap.newsletter.interact();
+});
+```
+
+### Hora.pagination
+
+Container providing methods for sending pagination events.
+
+### Hora.pagination.interact
+
+> Hora.pagination.interact()  ⇒ null
+
+Triggered when the pagination has been interacted with anywhere.
+
+```js
+$('.c-pagination').click(function() {
+    Wiretap.pagination.interact();
+});
+```
+
+### Hora.footer
+
+Container providing methods for sending footer events.
+
+### Hora.footer.interact
+
+> Hora.footer.interact()  ⇒ null
+
+Triggered when the footer has been interacted with anywhere.
+
+```js
+$('.c-social, .t-footer__links').click(function() {
+    Wiretap.footer.interact();
+});
+```
+
+### Hora.breadcrumb
+
+Container providing methods for sending breadcrumb events.
+
+### Hora.breadcrumb.interact
+
+> Hora.breadcrumb.interact()  ⇒ null
+
+Triggered when the breadcrumb has been interacted with anywhere.
+
+```js
+$('.c-breadcrumbs').click(function() {
+    Wiretap.breadcrumb.interact();
+});
+```
+
+### Hora.backToTop
+
+Container providing methods for sending backToTop events.
+
+### Hora.backToTop.click
+
+> Hora.backToTop.click()  ⇒ null
+
+Triggered when the backToTop has been clicked.
+
+```js
+$('.c-back-to-top a').click(function() {
+    Utils.scroll(document.body, 'scrollTop', 0, 300);
+
+    Wiretap.backToTop.click();
+
+    return false;
+});
+```
+
+### Hora.sidebar
+
+Container providing methods for sending sidebar events.
+
+### Hora.sidebar.open
+
+> Hora.sidebar.open()  ⇒ null
+
+Triggered when the sidebar has been interacted with anywhere.
+
+```js
+$('.c-sidebars').click(function() {
+    Wiretap.sidebar.open();
+});
+```
+
+### Hora.sidebar.close
+
+> Hora.sidebar.close()  ⇒ null
+
+Triggered when the sidebar has been interacted with anywhere.
+
+```js
+$('.c-sidebars').click(function() {
+    Wiretap.sidebar.close();
+});
+```
+
 Hora.navigationClick - Explicit - [menuTitle, itemTitle] - Tracks navigations click events.
-Hora.searchToggle - Explicit - Tracks toggling search.
-Hora.minicartToggle - Explicit - Tracks toggling minicart.
-Hora.breadcrumbClick - Explicit - Tracks breadcrumb click events.
-Hora.backToTopClick - Explicit - Tracks back to top click events.
-Hora.newsletterInteraction - Explicit - Tracks interactions with the newsletter area.
-Hora.footerInteraction - Explicit - Tracks interactions with the footer area.
+
 Hora.paginationInteraction - Explicit - Tracks interactions with the pagination area.
 Hora.filtersToggle - Explicit - Tracks toggling product filters.
 Hora.scrollToBottom - Implicit - Tracks when the user has scrolled to the bottom of the page. 
@@ -81,13 +413,7 @@ Hora.adjustQuantity - Explicit - [title, amount] - Tracks when the product quant
 Hora.adjustSize - Explicit - [title, amount] - Tracks when the product size has been adjusted.
 Hora.error - Explicit - [title, comment] - Records any errors that have occurred.
 Hora.checkReviews - Explicit - [title] - Tracks when the user checks the product reviews.
-Hora.sidebarOpened - Explicit - [title] - Tracks when a sidebar has been opened.
-Hora.sidebarClosed - Explicit - [title] - Tracks when a sidebar has been closed.
 Hora.cartItemAdded - Explicit - Tracks when an item has been added to cart.
-Hora.minicartRemoveItem - Explicit - Tracks when an item has been removed via the minicart.
-Hora.minicartEditEnable - Explicit - Tracks when the minicart items are being edited.
-Hora.minicartEditDisable - Explicit - Tracks when the minicart items have stopped being edited.
-Hora.minicartChangeQuantity - Explicit - Tracks when the minicart item quantities have been changed.
 Hora.accordionOpen - Explicit - [title, currentItem] - Tracks when an accordion item has been opened.
 Hora.accordionClose - Explicit - [title, currentItem] - Tracks when an accordion item has been closed.
 Hora.accordionLoad - Explicit - [title, totalItems] - Tracks when an accordion has been setup and is required for the other accordion events to work.
