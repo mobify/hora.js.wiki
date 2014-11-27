@@ -48,4 +48,4 @@
 * 6.7. [[accordion|API#horaaccordion]]
  * 6.7.1. [[load|API#horaaccordionload]]
  * 6.7.2. [[open|API#horaaccordionopen]]
- * 6.7.3. [[open|API#horaaccordionclose]]
+ * 6.7.3. [[close|API#horaaccordionclose]]
