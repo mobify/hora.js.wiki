@@ -229,3 +229,6 @@
         </tr>
     </tbody>
 </table>
+
+| Have a UX question? [[Submit it here|Submit-an-Insight]] and we'll give you our insight |
+|-----|
