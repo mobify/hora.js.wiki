@@ -21,7 +21,6 @@ Hora.js is a convenient and simple wrapper for sending Mobify Analytics events (
 * 3.1. [[Sending Transactions|Transactions#sending-transactions]]
 * 3.2. [[Verifying Transaction Requests (using DevTools)|Transactions#32-verifying-transaction-requests-using-devtools]]
 
-
 **4. [[Analytics|Analytics]]**
 
 * 4.1. [[Getting Started|Analytics#current-events]]
@@ -49,7 +48,6 @@ Hora.js is a convenient and simple wrapper for sending Mobify Analytics events (
  * 6.6.4. [[Hora.carousel.slideClick|API#carousel]]
  * 6.6.5. [[Hora.carousel.arrowClick|API#carousel]]
 
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
 
 | Have a UX question? [[Submit it here]] and we'll give our insight |
 |-----|
