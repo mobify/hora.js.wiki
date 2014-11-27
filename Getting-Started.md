@@ -6,26 +6,26 @@ Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec
 
 Hora is used as a Bower component. It can be added to your bower.json like this:
 
-```
+```js
 "hora": "mobify/hora"
 ```
 
 Then run:
 
-```
+```cli
 $ [sudo] bower install
 ```
 
 Now lets create a shortcut for it in your `assets/js/ui/config.js` file by adding this:
 
-```
+```js
 'hora': '../../../bower_components/hora/src/hora',
 ```
 
 Include 'hora' in your `main.js` dependency list.
 Now, include 'hora' into one of your main UI scripts and set it up like this:
 
-```
+```js
 define([
     '$',
     'hora'
