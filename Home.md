@@ -56,29 +56,3 @@ Hora.js is a convenient and simple wrapper for sending Mobify Analytics events (
 
 | Have a UX question? [[Submit it here]] and we'll give our insight |
 |-----|
-
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
-
-<table>
-<thead>
-<tr>
-<th>Project &amp; Community</th>
-<th>Setup Guide</th>
-<th>Technical Documentation</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a class="internal present" href="/hora/hora/wiki/Hora.js-project-and-community">Project &amp; Community</a></td>
-<td><a class="internal present" href="/hora/hora/wiki/Setting-up-Hora.js">Setup Guide</a></td>
-<td><a class="internal present" href="/hora/hora/wiki/Hora.js-technical-documentation">Technical Documentation</a></td>
-</tr>
-<tr>
-<td>About the open-source project, our community and how to contribute</td>
-<td>A step-by-step guide to running Hora.js</td>
-<td>Detailed technical documentation on Hora.js and its five sub-systems</td>
-</tr>
-</tbody>
-</table>
-
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et.
