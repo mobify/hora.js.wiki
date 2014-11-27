@@ -3,9 +3,9 @@
 ## Table of Contents
 **1. [[Getting Started]]**
 
-* 1.1. [[Installation|Getting-Started#installation]]
-* 1.2. [[Adding to Project|Getting-Started#adding-to-project]]
-* 1.3. [[Supported Features|Getting-Started#supported-features]]
+* 1.1. [[Installation|Getting-Started#11-installation]]
+* 1.2. [[Adding to Project|Getting-Started#12-adding-to-project]]
+* 1.3. [[Supported Features|Getting-Started#13-supported-features]]
 
 **2. [[Interactions|Interactions]]**
 
