@@ -41,12 +41,16 @@ Hora.js is a convenient and simple wrapper for sending Mobify Analytics events (
 * 6.4. [[proxyUniversalAnalytics|API#init]]
 * 6.5. [[orientation|API#init]]
  * 6.5.1. [[change|API#init]]
-* 6.6. [[carousel|API#horacarousel]]
- * 6.6.1. [[load|API#horacarouselload]]
- * 6.6.2. [[swipe|API#carousel]]
- * 6.6.3. [[zoom|API#carousel]]
- * 6.6.4. [[slideClick|API#carousel]]
- * 6.6.5. [[arrowClick|API#carousel]]
+* 6.6. [[carousel|API#carousel]]
+ * 6.6.1. [[load|API#carouselload]]
+ * 6.6.2. [[swipe|API#carouselswipe]]
+ * 6.6.3. [[zoom|API#carouselzoom]]
+ * 6.6.4. [[slideClick|API#carouselslideClick]]
+ * 6.6.5. [[arrowClick|API#carouselarrowClick]]
+* 6.7. [[accordion|API#accordion]]
+ * 6.7.1. [[load|API#accordionload]]
+ * 6.7.2. [[open|API#accordionopen]]
+ * 6.7.3. [[open|API#accordionclose]]
 
 
 | Have a UX question? [[Submit it here]] and we'll give our insight |
