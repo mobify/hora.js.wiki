@@ -35,7 +35,7 @@ $('.c-pagination').click(function() {
 | [View Source](../blob/master/examples/basic-interactions.js) |
 |-----|
 
-## 2.2. Tracking sidebar open/close
+## 2.2. Tracking Sidebar Open/Close
 
 Example 2:
 
@@ -50,13 +50,13 @@ var pikabu = new Pikabu({
 });
 ```
 
-## 2.3. Tracking carousel interactions
+## 2.3. Tracking Carousel Interactions
 
 Example 3:
 
 TODO
 
-## 2.4. Tracking accordion interactions
+## 2.4. Tracking Accordion Interactions
 
 Example 4:
 
