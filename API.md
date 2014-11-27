@@ -242,6 +242,7 @@ Container providing methods for sending cart events.
 ### Hora.cart.addItem
 
 > Hora.cart.addItem(position = null)  ⇒ null
+
 > position = Fixed Click from PDP, Fixed Click from PLP, Fixed Click from Cart, Static Click from PDP, Static Click from PLP, Static Click from Cart, Click from Mini-Cart
 
 Triggered when a cart item has been added. 
@@ -257,6 +258,7 @@ Ply.core.listen('addToCart', function() {
 ### Hora.cart.removeItem
 
 > Hora.cart.removeItem(position = null)  ⇒ null
+
 > position = Fixed Click from PDP, Fixed Click from PLP, Fixed Click from Cart, Static Click from PDP, Static Click from PLP, Static Click from Cart, Click from Mini-Cart
 
 Triggered when a cart item has been removed. 
@@ -314,6 +316,7 @@ Ply.core.listen('cartEditDisabled', function() {
 ### Hora.minicart.changeQuantity
 
 > Hora.minicart.changeQuantity()  ⇒ null
+
 > type = Increase, Decrease
 
 Triggered when the mini-cart item quantity has been changed.
@@ -511,6 +514,7 @@ Container providing methods for sending error events.
 ### Hora.error.unsuccessfulAddToCart
 
 > Hora.error.unsuccessfulAddToCart(reason = null)  ⇒ null
+
 > reason = Out of Stock
 
 Triggered when an unsuccessfull add to cart happens.
@@ -522,6 +526,7 @@ Hora.error.unsuccessfulAddToCart(reason);
 ### Hora.error.unsuccessfulPlaceOrder
 
 > Hora.error.unsuccessfulPlaceOrder(reason = null)  ⇒ null
+
 > reason = Invalid Email Address
 
 Triggered when an unsuccessfull order happens.
@@ -533,6 +538,7 @@ Hora.error.unsuccessfulPlaceOrder(reason);
 ### Hora.error.console
 
 > Hora.error.console(message = null)  ⇒ null
+
 > message = Undefined x variable
 
 Triggered when a console error happens.
@@ -544,6 +550,7 @@ Hora.error.console(message);
 ### Hora.error.alert
 
 > Hora.error.alert(message = null)  ⇒ null
+
 > message = Unknown Error
 
 Triggered when a alert happens.
@@ -559,6 +566,7 @@ Container providing methods for sending scroll events.
 ### Hora.scroll.up
 
 > Hora.scroll.up(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when a scroll up happens.
@@ -570,6 +578,7 @@ Hora.scroll.up('PLP');
 ### Hora.scroll.down
 
 > Hora.scroll.down(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when a scroll down happens.
@@ -581,6 +590,7 @@ Hora.scroll.down('PLP');
 ### Hora.scroll.top
 
 > Hora.scroll.top(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when the scroll position hits the top of some element.
@@ -592,6 +602,7 @@ Hora.scroll.top('PLP');
 ### Hora.scroll.bottom
 
 > Hora.scroll.bottom(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when the scroll position hits the bottom of some element.
@@ -607,6 +618,7 @@ Container providing methods for sending color events.
 ### Hora.color.change
 
 > Hora.color.change(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when a color change happens.
@@ -622,6 +634,7 @@ Container providing methods for sending quantity events.
 ### Hora.quantity.change
 
 > Hora.quantity.change(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when a quantity change happens.
@@ -652,6 +665,7 @@ Container providing methods for sending navigation events.
 ### Hora.navigation.click
 
 > Hora.navigation.click(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when a navigation click happens.
@@ -682,6 +696,7 @@ Container providing methods for sending email me back events.
 ### Hora.emailMeBack.open
 
 > Hora.emailMeBack.open(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when the email me back model is opened.
@@ -697,6 +712,7 @@ Container providing methods for sending reviews events.
 ### Hora.reviews.read
 
 > Hora.reviews.read(title = null)  ⇒ null
+
 > title = PLP
 
 Triggered when the reviews have been read.
