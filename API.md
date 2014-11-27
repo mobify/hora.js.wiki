@@ -2,6 +2,10 @@
 
 Initializes Hora and and sets up implicitly tracked events (eg. `Hora.orientation.change()`, `Hora.scroll.bottom(document)`).
 
+```js
+Hora.init();
+```
+
 ### Hora.send
 
 > Hora.send(N1 ... Nx)
@@ -452,16 +456,251 @@ $('.c-sidebars').click(function() {
 });
 ```
 
-Hora.navigationClick - Explicit - [menuTitle, itemTitle] - Tracks navigations click events.
+### Hora.sideGuide
 
-Hora.paginationInteraction - Explicit - Tracks interactions with the pagination area.
-Hora.filtersToggle - Explicit - Tracks toggling product filters.
-Hora.scrollToBottom - Implicit - Tracks when the user has scrolled to the bottom of the page. 
-Hora.sizeGuideOpen - Explicit - Tracks when the size guide is opened.
-Hora.emailFriend - Explicit - Tracks when the email a friend modal is opened.
-Hora.emailMeBack - Explicit - Tracks when the email me back modal is opened.
-Hora.adjustColor - Explicit - [title] - Tracks when the product color has been adjusted.
-Hora.adjustQuantity - Explicit - [title, amount] - Tracks when the product quantity has been adjusted.
-Hora.adjustSize - Explicit - [title, amount] - Tracks when the product size has been adjusted.
-Hora.error - Explicit - [title, comment] - Records any errors that have occurred.
-Hora.checkReviews - Explicit - [title] - Tracks when the user checks the product reviews.
+Container providing methods for sending side guide events.
+
+### Hora.sideGuide.open
+
+> Hora.sideGuide.open()  ⇒ null
+
+Triggered when the side guide has been opened.
+
+```js
+$('.js-size-guide').on('click', function(e) {
+    Hora.sizeGuide.open('PDP');
+});
+```
+
+### Hora.filters
+
+Container providing methods for sending filter events.
+
+### Hora.filters.toggle
+
+> Hora.filters.toggle()  ⇒ null
+
+Triggered when the filters has been toggled.
+
+```js
+$('.js-filter-results-button').on('click', function() {
+    Hora.filters.toggle('PLP');
+});
+```
+
+### Hora.pagination
+
+Container providing methods for sending pagination events.
+
+### Hora.pagination.interact
+
+> Hora.pagination.interact()  ⇒ null
+
+Triggered when the pagination has been interact.
+
+```js
+$('.c-pagination').click(function() {
+    Hora.pagination.interact();
+});
+```
+
+### Hora.error
+
+Container providing methods for sending error events.
+
+### Hora.error.unsuccessfulAddToCart
+
+> Hora.error.unsuccessfulAddToCart(reason = null)  ⇒ null
+> reason = Out of Stock
+
+Triggered when an unsuccessfull add to cart happens.
+
+```js
+Hora.error.unsuccessfulAddToCart(reason);
+```
+
+### Hora.error.unsuccessfulPlaceOrder
+
+> Hora.error.unsuccessfulPlaceOrder(reason = null)  ⇒ null
+> reason = Invalid Email Address
+
+Triggered when an unsuccessfull order happens.
+
+```js
+Hora.error.unsuccessfulPlaceOrder(reason);
+```
+
+### Hora.error.console
+
+> Hora.error.console(message = null)  ⇒ null
+> message = Undefined x variable
+
+Triggered when a console error happens.
+
+```js
+Hora.error.console(message);
+```
+
+### Hora.error.alert
+
+> Hora.error.alert(message = null)  ⇒ null
+> message = Unknown Error
+
+Triggered when a alert happens.
+
+```js
+Hora.error.alert(message);
+```
+
+### Hora.scroll
+
+Container providing methods for sending scroll events.
+
+### Hora.scroll.down
+
+> Hora.scroll.down(title = null)  ⇒ null
+> title = PLP
+
+Triggered when a scroll down happens.
+
+```js
+Hora.scroll.down('PLP');
+```
+
+### Hora.scroll.up
+
+> Hora.scroll.up(title = null)  ⇒ null
+> title = PLP
+
+Triggered when a scroll up happens.
+
+```js
+Hora.scroll.up('PLP');
+```
+
+### Hora.scroll.top
+
+> Hora.scroll.top(title = null)  ⇒ null
+> title = PLP
+
+Triggered when the scroll position hits the top of some element.
+
+```js
+Hora.scroll.top('PLP');
+```
+
+### Hora.scroll.bottom
+
+> Hora.scroll.bottom(title = null)  ⇒ null
+> title = PLP
+
+Triggered when the scroll position hits the bottom of some element.
+
+```js
+Hora.scroll.bottom('PLP');
+```
+
+### Hora.color
+
+Container providing methods for sending color events.
+
+### Hora.color.change
+
+> Hora.color.change(title = null)  ⇒ null
+> title = PLP
+
+Triggered when a color change happens.
+
+```js
+Hora.color.change('PLP');
+```
+
+### Hora.quantity
+
+Container providing methods for sending quantity events.
+
+### Hora.quantity.change
+
+> Hora.quantity.change(title = null)  ⇒ null
+> title = PLP
+
+Triggered when a quantity change happens.
+
+```js
+Hora.quantity.change('PLP');
+```
+
+### Hora.size
+
+Container providing methods for sending size events.
+
+### Hora.size.change
+
+> Hora.size.change(title = null)  ⇒ null
+> title = PLP
+
+Triggered when a size change happens.
+
+```js
+Hora.size.change('PLP');
+```
+
+### Hora.navigation
+
+Container providing methods for sending navigation events.
+
+### Hora.navigation.click
+
+> Hora.navigation.click(title = null)  ⇒ null
+> title = PLP
+
+Triggered when a navigation click happens.
+
+```js
+Hora.navigation.click('PLP');
+```
+
+### Hora.emailFriend
+
+Container providing methods for sending email friend events.
+
+### Hora.emailFriend.open
+
+> Hora.emailFriend.open(title = null)  ⇒ null
+> title = PLP
+
+Triggered when the email friend model is opened.
+
+```js
+Hora.emailFriend.open('PLP');
+```
+
+### Hora.emailMeBack
+
+Container providing methods for sending email me back events.
+
+### Hora.emailMeBack.open
+
+> Hora.emailMeBack.open(title = null)  ⇒ null
+> title = PLP
+
+Triggered when the email me back model is opened.
+
+```js
+Hora.emailMeBack.open('PLP');
+```
+
+### Hora.reviews
+
+Container providing methods for sending reviews events.
+
+### Hora.reviews.read
+
+> Hora.reviews.read(title = null)  ⇒ null
+> title = PLP
+
+Triggered when the reviews have been read.
+
+```js
+Hora.reviews.read('PLP');
+```
