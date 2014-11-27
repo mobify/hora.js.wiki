@@ -179,6 +179,58 @@ $productGallery.find('a.js-prev, a.js-next').on('touchstart', function() {
 });
 ```
 
+### Hora.accordion
+
+Container providing methods for sending accordion events.
+
+### Hora.accordion.load
+
+> Hora.accordion.load(title, totalItems)  ⇒ null
+
+Signifies that the accordion has been loaded. 
+
+```js
+var $productInfo = $('.js-productDetail__Info');
+
+var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
+    ...
+});
+
+Wiretap.accordion.load('Product Info', $productInfo.find('.js-bellows-item').length);
+```
+
+### Hora.accordion.open
+
+> Hora.accordion.open(title, totalItems)  ⇒ null
+
+Signifies that the accordion has been opened. 
+
+```js
+var $productInfo = $('.js-productDetail__Info');
+
+var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
+    'opened': function(e, ui) {
+        Wiretap.accordion.open('Product Info', ui.item.index() + 1);
+    }
+});
+```
+
+### Hora.accordion.close
+
+> Hora.accordion.close(title, totalItems)  ⇒ null
+
+Signifies that the accordion has been closeed. 
+
+```js
+var $productInfo = $('.js-productDetail__Info');
+
+var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
+    'closed': function(e, ui) {
+        Wiretap.accordion.close('Product Info', ui.item.index() + 1);
+    }
+});
+```
+
 ### Hora.cart
 
 Container providing methods for sending cart events.
