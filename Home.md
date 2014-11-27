@@ -12,9 +12,9 @@ Hora.js is a convenient and simple wrapper for sending Mobify Analytics events (
 **2. [[Interactions|Interactions]]**
 
 * 2.1. [[Basic Interactions|Interactions#21-basic-interactions]]
-* 2.2. [[Basic Interactions|Interactions#22-tracking-sidebar-openclose]]
-* 2.3. [[Tracking carousel interactions|Interactions#23-tracking-carousel-interactions]]
-* 2.4. [[Tracking accordion interactions|Interactions#24-tracking-accordion-interactions]]
+* 2.2. [[Tracking Sidebar Open/Close|Interactions#22-tracking-sidebar-openclose]]
+* 2.3. [[Tracking Carousel Interactions|Interactions#23-tracking-carousel-interactions]]
+* 2.4. [[Tracking Accordion Interactions|Interactions#24-tracking-accordion-interactions]]
 
 **3. [[Transactions|Transactions]]**
 
