@@ -32,6 +32,9 @@ Hora.js is a convenient and simple wrapper for sending Mobify Analytics events (
 
 **5. [[Insights|Insights]]**
 
+| Have a UX question? [[Submit it here|Submit-an-Insight]] and we'll give our insight |
+|-----|
+
 * 5.1. [[Questions|Insights#questions]]
 
 **6. [[API|API]]**
@@ -104,7 +107,3 @@ Hora.js is a convenient and simple wrapper for sending Mobify Analytics events (
  * 6.27.1. [[open|API#horaemailmebackopen]]
 * 6.28. [[reviews|API#horareviews]]
  * 6.28.1. [[read|API#horareviewsread]]
-
-
-| Have a UX question? [[Submit it here|Submit-an-Insight]] and we'll give our insight |
-|-----|
