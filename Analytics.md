@@ -15,8 +15,11 @@ Choose these two segments: "Insights - Checkout - With Secondary Information" an
 It should look similar to this: ![dashboard](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/icz1-f_r.png)
 
 **Ecommerce Conversion Rate:** Use this to compare conversions.
+
 **Sessions:** Use this to determine popularity.
+
 **Revenue:** Compare this to sessions to determine if one of the segments has higher revenue pull.
+
 **Sessions by Browser:** Use this to determine if the results are due to a better user experience on a particular browser or device.
 
 ## Current Segments
