@@ -49,7 +49,7 @@ Signifies that the orientation has been changed.
 
 ```js
 $(window).on('orientationchange', function() {
-    Wiretap.orientation.change();
+    Hora.orientation.change();
 });
 ```
 
@@ -70,7 +70,7 @@ var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
     ...
 });
 
-Wiretap.carousel.load('PDP', $productGallery.find('.js-scooch-item').length);
+Hora.carousel.load('PDP', $productGallery.find('.js-scooch-item').length);
 ```
 
 ### Hora.carousel.swipe
@@ -87,7 +87,7 @@ var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
 });
 
 $productGallery.on('afterSlide', function(e, oldIdx, newIdx) {
-    Wiretap.carousel.swipe('PDP', newIdx);
+    Hora.carousel.swipe('PDP', newIdx);
 });
 ```
 
@@ -112,7 +112,7 @@ $productGallery.find('.js-scooch-item a').each(function() {
     magnifik.$element.bind('magnifik:open', function() {
         var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
 
-        Wiretap.carousel.zoom('PDP', currentSlide);
+        Hora.carousel.zoom('PDP', currentSlide);
     });
 });
 ```
@@ -133,7 +133,7 @@ var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
 $productGallery.find('.js-scooch-item a').on('touchstart', function() {
     var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
 
-    Wiretap.carousel.slideClick('PDP', currentSlide);
+    Hora.carousel.slideClick('PDP', currentSlide);
 });
 ```
 
@@ -154,7 +154,7 @@ $productGallery.find('a.js-prev, a.js-next').on('touchstart', function() {
     var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
     var direction = $(this).hasClass('js-next') ? 'next' : 'prev';
 
-    Wiretap.carousel.arrowClick('PDP', currentSlide, direction);
+    Hora.carousel.arrowClick('PDP', currentSlide, direction);
 });
 ```
 
@@ -175,7 +175,7 @@ $productGallery.find('a.js-prev, a.js-next').on('touchstart', function() {
     var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
     var direction = $(this).hasClass('js-next') ? 'next' : 'prev';
 
-    Wiretap.carousel.arrowClick('PDP', currentSlide, direction);
+    Hora.carousel.arrowClick('PDP', currentSlide, direction);
 });
 ```
 
@@ -196,7 +196,7 @@ var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
     ...
 });
 
-Wiretap.accordion.load('Product Info', $productInfo.find('.js-bellows-item').length);
+Hora.accordion.load('Product Info', $productInfo.find('.js-bellows-item').length);
 ```
 
 ### Hora.accordion.open
@@ -210,7 +210,7 @@ var $productInfo = $('.js-productDetail__Info');
 
 var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
     'opened': function(e, ui) {
-        Wiretap.accordion.open('Product Info', ui.item.index() + 1);
+        Hora.accordion.open('Product Info', ui.item.index() + 1);
     }
 });
 ```
@@ -226,7 +226,7 @@ var $productInfo = $('.js-productDetail__Info');
 
 var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
     'closed': function(e, ui) {
-        Wiretap.accordion.close('Product Info', ui.item.index() + 1);
+        Hora.accordion.close('Product Info', ui.item.index() + 1);
     }
 });
 ```
@@ -246,7 +246,7 @@ Triggered when a cart item has been added.
 
 ```js
 Ply.core.listen('addToCart', function() {
-    Wiretap.cart.addItem();
+    Hora.cart.addItem();
 });
 ```
 
@@ -261,7 +261,7 @@ Triggered when a cart item has been removed.
 
 ```js
 Ply.core.listen('removeFromCart', function() {
-    Wiretap.cart.removeItem();
+    Hora.cart.removeItem();
 });
 ```
 
@@ -277,7 +277,7 @@ Triggered when the mini-cart has been toggled (shown/hidden).
 
 ```js
 $('.js-mini-cart__toggle').click(function() {
-    Wiretap.minicart.toggle();
+    Hora.minicart.toggle();
 });
 ```
 
@@ -291,7 +291,7 @@ Triggered when the mini-cart editing has been enabled.
 
 ```js
 Ply.core.listen('cartEditEnabled', function() {
-    Wiretap.minicart.enableEdit();
+    Hora.minicart.enableEdit();
 });
 ```
 
@@ -303,7 +303,7 @@ Triggered when the mini-cart editing has been disabled.
 
 ```js
 Ply.core.listen('cartEditDisabled', function() {
-    Wiretap.minicart.enableEdit();
+    Hora.minicart.enableEdit();
 });
 ```
 
@@ -318,7 +318,7 @@ Triggered when the mini-cart item quantity has been changed.
 Ply.core.listen('quantityChanged', function() {
     var type = newQuantity > oldQuantity ? 'Increase' : 'Decrease';
 
-    Wiretap.minicart.changeQuantity(type);
+    Hora.minicart.changeQuantity(type);
 });
 ```
 
@@ -336,7 +336,7 @@ Triggered when the search has been toggled (shown/hidden).
 
 ```js
 $('.js-toggle-search').click(function() {
-    Wiretap.search.toggle();
+    Hora.search.toggle();
 });
 ```
 
@@ -352,7 +352,7 @@ Triggered when the newsletter has been interacted with anywhere.
 
 ```js
 $('.c-newsletter').click(function() {
-    Wiretap.newsletter.interact();
+    Hora.newsletter.interact();
 });
 ```
 
@@ -368,7 +368,7 @@ Triggered when the pagination has been interacted with anywhere.
 
 ```js
 $('.c-pagination').click(function() {
-    Wiretap.pagination.interact();
+    Hora.pagination.interact();
 });
 ```
 
@@ -384,7 +384,7 @@ Triggered when the footer has been interacted with anywhere.
 
 ```js
 $('.c-social, .t-footer__links').click(function() {
-    Wiretap.footer.interact();
+    Hora.footer.interact();
 });
 ```
 
@@ -400,7 +400,7 @@ Triggered when the breadcrumb has been interacted with anywhere.
 
 ```js
 $('.c-breadcrumbs').click(function() {
-    Wiretap.breadcrumb.interact();
+    Hora.breadcrumb.interact();
 });
 ```
 
@@ -418,7 +418,7 @@ Triggered when the backToTop has been clicked.
 $('.c-back-to-top a').click(function() {
     Utils.scroll(document.body, 'scrollTop', 0, 300);
 
-    Wiretap.backToTop.click();
+    Hora.backToTop.click();
 
     return false;
 });
@@ -436,7 +436,7 @@ Triggered when the sidebar has been interacted with anywhere.
 
 ```js
 $('.c-sidebars').click(function() {
-    Wiretap.sidebar.open();
+    Hora.sidebar.open();
 });
 ```
 
@@ -448,7 +448,7 @@ Triggered when the sidebar has been interacted with anywhere.
 
 ```js
 $('.c-sidebars').click(function() {
-    Wiretap.sidebar.close();
+    Hora.sidebar.close();
 });
 ```
 
@@ -465,7 +465,3 @@ Hora.adjustQuantity - Explicit - [title, amount] - Tracks when the product quant
 Hora.adjustSize - Explicit - [title, amount] - Tracks when the product size has been adjusted.
 Hora.error - Explicit - [title, comment] - Records any errors that have occurred.
 Hora.checkReviews - Explicit - [title] - Tracks when the user checks the product reviews.
-Hora.cartItemAdded - Explicit - Tracks when an item has been added to cart.
-Hora.accordionOpen - Explicit - [title, currentItem] - Tracks when an accordion item has been opened.
-Hora.accordionClose - Explicit - [title, currentItem] - Tracks when an accordion item has been closed.
-Hora.accordionLoad - Explicit - [title, totalItems] - Tracks when an accordion has been setup and is required for the other accordion events to work.
