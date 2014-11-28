@@ -664,14 +664,16 @@ Container providing methods for sending navigation events.
 
 ### Hora.navigation.click
 
-> Hora.navigation.click(title = null)  ⇒ null
+> Hora.navigation.click(menuTitle, itemTitle)  ⇒ null
 
-> title = PLP
+> menuTitle = Top Nav
 
-Triggered when a navigation click happens.
+> itemTitle = Womens
+
+Triggered when a navigation click happens. 
 
 ```js
-Hora.navigation.click('PLP');
+Hora.navigation.click('Top Nav', 'Womens');
 ```
 
 ### Hora.emailFriend
