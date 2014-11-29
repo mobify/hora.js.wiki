@@ -147,7 +147,7 @@ eg. Orientation > Change > Landscape to Portrait
 
             <td>Y</td>
 
-            <td><span>Not Implemented</span></td>
+            <td><span></span></td>
         </tr>
 
         <tr>
@@ -159,7 +159,7 @@ eg. Orientation > Change > Landscape to Portrait
 
             <td>Y</td>
 
-            <td><span>Not Implemented</span></td>
+            <td><span></span></td>
         </tr>
 
         <tr>
@@ -171,26 +171,25 @@ eg. Orientation > Change > Landscape to Portrait
 
             <td>Y</td>
 
-            <td><span>Not Implemented</span></td>
+            <td><span></span></td>
         </tr>
 
         <tr>
             <td>Scroll</td>
 
-            <td>Down, Up, Bottom</td>
+            <td>Up, Down, Top, Bottom</td>
 
             <td>(content title)</td>
 
             <td>Y</td>
 
-            <td>Not Implemented</td>
+            <td></td>
         </tr>
 
         <tr>
             <td>Error</td>
 
-            <td>Unsuccessful Add to Cart, Unsuccessful Place Order*,
-            Javascript Error*, Alert</td>
+            <td>Generic, Console, Alert, Unsuccessful Submission, Unsuccessful Add to Cart, Unsuccessful Place Order</td>
 
             <td>(error message)</td>
 
@@ -272,7 +271,7 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>&nbsp;</td>
 
-            <td>Adjust Quantity*</td>
+            <td>Change Quantity*</td>
 
             <td>Increase, Decrease</td>
 
@@ -283,7 +282,7 @@ eg. Orientation > Change > Landscape to Portrait
 
         <tr>
             <td>
-                <p>Product Filters*</p>
+                <p>Filters - PLP</p>
             </td>
 
             <td>Toggle</td>
@@ -463,7 +462,7 @@ eg. Orientation > Change > Landscape to Portrait
 
             <td>Start</td>
 
-            <td>Click from Cart, Click from Mini-Cart</td>
+            <td>Click From PDP, Click From Cart, Click From Mini-Cart</td>
 
             <td>Y</td>
 
