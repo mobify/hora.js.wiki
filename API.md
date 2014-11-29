@@ -77,11 +77,11 @@ var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
 Hora.carousel.load('PDP', $productGallery.find('.js-scooch-item').length);
 ```
 
-### Hora.carousel.swipe
+### Hora.carousel.slide
 
-> Hora.carousel.swipe(title, currentSlide)  ⇒ null
+> Hora.carousel.slide(title, currentSlide)  ⇒ null
 
-Triggered when a carousel item has slid.
+Triggered when a carousel done a slide.
 
 ```js
 var $productGallery = $('.js-productDetail__gallery');
@@ -91,7 +91,7 @@ var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
 });
 
 $productGallery.on('afterSlide', function(e, oldIdx, newIdx) {
-    Hora.carousel.swipe('PDP', newIdx);
+    Hora.carousel.slide('PDP', newIdx);
 });
 ```
 
@@ -109,7 +109,7 @@ var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
 });
 
 $productGallery.find('.js-scooch-item a').each(function() {
-    var magnifik = new window.Mobify.UI.Magnifik(this, {
+    var magnifik = $(this).magnifik({
         ...
     });
 
@@ -130,7 +130,7 @@ Triggered when a carousel item has been clicked.
 ```js
 var $productGallery = $('.js-productDetail__gallery');
 
-var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+var productGalleryScooch = $productGallery.scooch({
     ...
 });
 
@@ -150,7 +150,7 @@ Triggered when a carousel item has been clicked.
 ```js
 var $productGallery = $('.js-productDetail__gallery');
 
-var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+var productGalleryScooch = $productGallery.scooch({
     ...
 });
 
@@ -171,7 +171,7 @@ Triggered when a carousel item has been clicked.
 ```js
 var $productGallery = $('.js-productDetail__gallery');
 
-var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+var productGalleryScooch = $productGallery.scooch({
     ...
 });
 
@@ -196,7 +196,7 @@ Signifies that the accordion has been loaded.
 ```js
 var $productInfo = $('.js-productDetail__Info');
 
-var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
+var productInfoScooch = $productInfo.bellows({
     ...
 });
 
@@ -212,7 +212,7 @@ Signifies that the accordion has been opened.
 ```js
 var $productInfo = $('.js-productDetail__Info');
 
-var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
+var productInfoScooch = $productInfo.bellows({
     'opened': function(e, ui) {
         Hora.accordion.open('Product Info', ui.item.index() + 1);
     }
@@ -228,7 +228,7 @@ Signifies that the accordion has been closeed.
 ```js
 var $productInfo = $('.js-productDetail__Info');
 
-var productInfoScooch = new window.Mobify.UI.Bellows($productInfo[0], {
+var productInfoScooch = $productInfo.scooch({
     'closed': function(e, ui) {
         Hora.accordion.close('Product Info', ui.item.index() + 1);
     }
@@ -746,4 +746,3 @@ Triggered when the reviews have been read.
 ```js
 Hora.reviews.read('PLP');
 ```
-
