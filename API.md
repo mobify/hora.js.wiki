@@ -511,28 +511,16 @@ $('.c-pagination').click(function() {
 
 Container providing methods for sending error events.
 
-### Hora.error.unsuccessfulAddToCart
+### Hora.error.generic
 
-> Hora.error.unsuccessfulAddToCart(reason = null)  ⇒ null
+> Hora.error.generic(message = null)  ⇒ null
 
-> reason = Out of Stock
+> message = Message text
 
-Triggered when an unsuccessfull add to cart happens.
-
-```js
-Hora.error.unsuccessfulAddToCart(reason);
-```
-
-### Hora.error.unsuccessfulPlaceOrder
-
-> Hora.error.unsuccessfulPlaceOrder(reason = null)  ⇒ null
-
-> reason = Invalid Email Address
-
-Triggered when an unsuccessfull order happens.
+Triggered when any generic error happens.
 
 ```js
-Hora.error.unsuccessfulPlaceOrder(reason);
+Hora.error.alert(message);
 ```
 
 ### Hora.error.console
@@ -557,6 +545,42 @@ Triggered when a alert happens.
 
 ```js
 Hora.error.alert(message);
+```
+
+### Hora.error.unsuccessfulSubmission
+
+> Hora.error.unsuccessfulSubmission(reason = null)  ⇒ null
+
+> reason = Invalid Email Address
+
+Triggered when an unsuccessfull submission happens.
+
+```js
+Hora.error.unsuccessfulSubmission(reason);
+```
+
+### Hora.error.unsuccessfulAddToCart
+
+> Hora.error.unsuccessfulAddToCart(reason = null)  ⇒ null
+
+> reason = Out of Stock
+
+Triggered when an unsuccessfull add to cart happens.
+
+```js
+Hora.error.unsuccessfulAddToCart(reason);
+```
+
+### Hora.error.unsuccessfulPlaceOrder
+
+> Hora.error.unsuccessfulPlaceOrder(reason = null)  ⇒ null
+
+> reason = Invalid Email Address
+
+Triggered when an unsuccessfull order happens.
+
+```js
+Hora.error.unsuccessfulPlaceOrder(reason);
 ```
 
 ### Hora.scroll
