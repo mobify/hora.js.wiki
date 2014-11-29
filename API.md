@@ -86,7 +86,7 @@ Triggered when a carousel done a slide.
 ```js
 var $productGallery = $('.js-productDetail__gallery');
 
-var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+var productGalleryScooch = $productGallery.scooch({
     ...
 });
 
@@ -104,7 +104,7 @@ Triggered when a carousel item has been zoomed.
 ```js
 var $productGallery = $('.js-productDetail__gallery');
 
-var productGalleryScooch = new window.Mobify.UI.Scooch($productGallery[0], {
+var productGalleryScooch = $productGallery.scooch{
     ...
 });
 
