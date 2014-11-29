@@ -54,7 +54,7 @@ eg. Cart > Add item
 
 eg. Checkout > Navigate
 
-eg. Product Filters > Change: Size
+eg. Filters - PLP > Change > Size
 
 eg. Orientation > Change > Landscape to Portrait 
 
