@@ -282,7 +282,8 @@ eg. Orientation > Change > Landscape to Portrait
 
         <tr>
             <td>
-                <p>Filters - PLP</p>
+                <p>Filters - X</p>
+                <p>X = PLP, etc.</p>
             </td>
 
             <td>Toggle</td>
