@@ -48,7 +48,7 @@ In Google Analytics, you can apply one or more of these segments to compare data
 
 Events will come into Google Analytics in the following format: **Category > Action > Value**
 
-ie. If the first swipe on a PDP carousel is on slide #4, it will show up as: Carousel - PDP > First Swipe > Slide #4
+ie. If the first swipe on a PDP carousel is on slide #4, it will show up as: **Carousel - PDP > First Swipe > Slide #4**
 
 eg. Cart > Add item
 
