@@ -20,15 +20,15 @@ $('.c-back-to-top a').click(function() {
 });
 
 $('.c-newsletter').click(function() {
-    Hora.newsletter.interact();
+    Hora.newsletter.click();
 });
 
 $('.c-social, .t-footer__links').click(function() {
-    Hora.footer.interact();
+    Hora.footer.click();
 });
 
 $('.c-pagination').click(function() {
-    Hora.pagination.interact();
+    Hora.pagination.click();
 });
 ```
 
