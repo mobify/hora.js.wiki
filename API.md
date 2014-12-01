@@ -351,15 +351,15 @@ $('.js-toggle-search').click(function() {
 
 Container providing methods for sending newsletter events.
 
-### Hora.newsletter.interact
+### Hora.newsletter.click
 
-> Hora.newsletter.interact()  ⇒ null
+> Hora.newsletter.click()  ⇒ null
 
-Triggered when the newsletter has been interacted with anywhere.
+Triggered when the newsletter has been clicked with anywhere.
 
 ```js
 $('.c-newsletter').click(function() {
-    Hora.newsletter.interact();
+    Hora.newsletter.click();
 });
 ```
 
@@ -367,15 +367,15 @@ $('.c-newsletter').click(function() {
 
 Container providing methods for sending pagination events.
 
-### Hora.pagination.interact
+### Hora.pagination.click
 
-> Hora.pagination.interact()  ⇒ null
+> Hora.pagination.click()  ⇒ null
 
-Triggered when the pagination has been interacted with anywhere.
+Triggered when the pagination has been clicked with anywhere.
 
 ```js
 $('.c-pagination').click(function() {
-    Hora.pagination.interact();
+    Hora.pagination.click();
 });
 ```
 
@@ -383,15 +383,15 @@ $('.c-pagination').click(function() {
 
 Container providing methods for sending footer events.
 
-### Hora.footer.interact
+### Hora.footer.click
 
-> Hora.footer.interact()  ⇒ null
+> Hora.footer.click()  ⇒ null
 
-Triggered when the footer has been interacted with anywhere.
+Triggered when the footer has been clicked with anywhere.
 
 ```js
 $('.c-social, .t-footer__links').click(function() {
-    Hora.footer.interact();
+    Hora.footer.click();
 });
 ```
 
@@ -399,15 +399,15 @@ $('.c-social, .t-footer__links').click(function() {
 
 Container providing methods for sending breadcrumb events.
 
-### Hora.breadcrumb.interact
+### Hora.breadcrumb.click
 
-> Hora.breadcrumb.interact()  ⇒ null
+> Hora.breadcrumb.click()  ⇒ null
 
-Triggered when the breadcrumb has been interacted with anywhere.
+Triggered when the breadcrumb has been clicked with anywhere.
 
 ```js
 $('.c-breadcrumbs').click(function() {
-    Hora.breadcrumb.interact();
+    Hora.breadcrumb.click();
 });
 ```
 
@@ -439,7 +439,7 @@ Container providing methods for sending sidebar events.
 
 > Hora.sidebar.open()  ⇒ null
 
-Triggered when the sidebar has been interacted with anywhere.
+Triggered when the sidebar has been clicked with anywhere.
 
 ```js
 $('.c-sidebars').click(function() {
@@ -451,7 +451,7 @@ $('.c-sidebars').click(function() {
 
 > Hora.sidebar.close()  ⇒ null
 
-Triggered when the sidebar has been interacted with anywhere.
+Triggered when the sidebar has been clicked with anywhere.
 
 ```js
 $('.c-sidebars').click(function() {
@@ -495,15 +495,15 @@ $('.js-filter-results-button').on('click', function() {
 
 Container providing methods for sending pagination events.
 
-### Hora.pagination.interact
+### Hora.pagination.click
 
-> Hora.pagination.interact()  ⇒ null
+> Hora.pagination.click()  ⇒ null
 
-Triggered when the pagination has been interact.
+Triggered when the pagination has been click.
 
 ```js
 $('.c-pagination').click(function() {
-    Hora.pagination.interact();
+    Hora.pagination.click();
 });
 ```
 
