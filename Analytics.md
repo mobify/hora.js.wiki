@@ -336,7 +336,7 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>Breadcrumb</td>
 
-            <td>Interact</td>
+            <td>Click</td>
 
             <td>&nbsp;</td>
 
@@ -348,7 +348,7 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>Newsletter</td>
 
-            <td>Interact</td>
+            <td>Click</td>
 
             <td>&nbsp;</td>
 
@@ -360,7 +360,7 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>Footer</td>
 
-            <td>Interact</td>
+            <td>Click</td>
 
             <td>&nbsp;</td>
 
@@ -372,7 +372,7 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>Pagination</td>
 
-            <td>Interact</td>
+            <td>Click</td>
 
             <td>&nbsp;</td>
 
