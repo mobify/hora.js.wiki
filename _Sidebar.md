@@ -33,6 +33,9 @@
 
 * 5.1. [[Questions|Insights#questions]]
 
+| Have a UX question? [[Submit it here|Submit-an-Insight]] and we'll give you our insight |
+|-----|
+
 **6. [[API|API]]**
 
 * 6.1. [[init|API#horainit]]
@@ -61,13 +64,13 @@
 * 6.10. [[search|API#horasearch]]
  * 6.10.1. [[toggle|API#horasearchtoggle]]
 * 6.11. [[newsletter|API#horanewsletter]]
- * 6.11.1. [[interact|API#horanewsletterinteract]]
+ * 6.11.1. [[click|API#horanewsletterclick]]
 * 6.12. [[pagination|API#horapagination]]
- * 6.12.1. [[interact|API#horapaginationinteract]]
+ * 6.12.1. [[click|API#horapaginationclick]]
 * 6.13. [[footer|API#horafooter]]
- * 6.13.1. [[interact|API#horafooterinteract]]
+ * 6.13.1. [[click|API#horafooterclick]]
 * 6.14. [[breadcrumb|API#horabreadcrumb]]
- * 6.14.1. [[interact|API#horabreadcrumbinteract]]
+ * 6.14.1. [[click|API#horabreadcrumbclick]]
 * 6.15. [[backToTop|API#horabacktotop]]
  * 6.15.1. [[click|API#horabacktotopclick]]
 * 6.16. [[sidebar|API#horasidebar]]
@@ -78,12 +81,13 @@
 * 6.18. [[filters|API#horafilters]]
  * 6.18.1. [[toggle|API#horafilterstoggle]]
 * 6.19. [[pagination|API#horapagination]]
- * 6.19.1. [[interact|API#horapaginationinteract]]
+ * 6.19.1. [[click|API#horapaginationclick]]
 * 6.20. [[error|API#horaerror]]
- * 6.20.1. [[unsuccessfulAddToCart|API#horaerrorunsuccessfuladdtocart]]
- * 6.20.2. [[unsuccessfulPlaceOrder|API#horaerrorunsuccessfulplaceorder]]
- * 6.20.3. [[console|API#horaerrorconsole]]
- * 6.20.4. [[error|API#horaerrorerror]]
+ * 6.20.1. [[generic|API#horaerrorgeneric]]
+ * 6.20.2. [[console|API#horaerrorconsole]]
+ * 6.20.3. [[unsuccessfulSubmission|API#horaerrorunsuccessfulsubmission]]
+ * 6.20.4. [[unsuccessfulAddToCart|API#horaerrorunsuccessfuladdtocart]]
+ * 6.20.5. [[unsuccessfulPlaceOrder|API#horaerrorunsuccessfulplaceorder]]
 * 6.21. [[scroll|API#horascroll]]
  * 6.21.1. [[up|API#horascrollup]]
  * 6.21.2. [[down|API#horascrolldown]]
