@@ -33,9 +33,6 @@
 
 * 5.1. [[Questions|Insights#questions]]
 
-| Have a UX question? [[Submit it here|Submit-an-Insight]] and we'll give you our insight |
-|-----|
-
 **6. [[API|API]]**
 
 * 6.1. [[init|API#horainit]]
