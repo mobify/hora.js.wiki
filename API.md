@@ -755,7 +755,7 @@ Container providing methods for sending transaction events.
 
 > Hora.transaction.send(transactionId, affiliation, transaction, transactionItems)  ⇒ null
 
-> transactionId (string) Transaction ID
+> **transactionId (string)** Transaction ID
 
 > affiliation (string) Affiliation name (usually the store name)
 
