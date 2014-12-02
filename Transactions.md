@@ -1,11 +1,31 @@
 ## 3.1. Sending Transactions
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam ac leo mollis, lacinia ex in, maximus mi. Integer pellentesque magna in nibh malesuada, eu porta nisi porta. Nullam id cursus lorem. Proin fringilla tempus finibus. Cras ac pulvinar nisi. Morbi viverra orci odio, at dictum nisi ullamcorper non. Curabitur in dictum dui. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aliquam ultricies eros quis faucibus egestas. Pellentesque tempor sagittis risus et commodo. Donec nunc tellus, sodales venenatis cursus non, convallis vitae eros. Pellentesque ac orci dui. Nam nec pellentesque urna, et elementum est. Nullam feugiat volutpat est. Proin ut leo enim. Sed molestie augue vitae eleifend gravida.
+Hora.js makes it easy to send transaction data to Google Analytics. 
 
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et. Praesent lobortis orci orci, eget condimentum purus fermentum non. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+```js
+Hora.sendTransaction('1234', 'Acme Clothing', {
+    revenue: 11.99,
+    shipping: 5,
+    tax: 1.29
+}, []);
+```
+
+See the [[definition of Hora.sendTransaction here|API#horasendtransaction]].
+
 
 ## 3.2. Verifying Transaction Requests (using DevTools)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam ac leo mollis, lacinia ex in, maximus mi. Integer pellentesque magna in nibh malesuada, eu porta nisi porta. Nullam id cursus lorem. Proin fringilla tempus finibus. Cras ac pulvinar nisi. Morbi viverra orci odio, at dictum nisi ullamcorper non. Curabitur in dictum dui. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aliquam ultricies eros quis faucibus egestas. Pellentesque tempor sagittis risus et commodo. Donec nunc tellus, sodales venenatis cursus non, convallis vitae eros. Pellentesque ac orci dui. Nam nec pellentesque urna, et elementum est. Nullam feugiat volutpat est. Proin ut leo enim. Sed molestie augue vitae eleifend gravida.
+First go to the page you want to verify. Once you are there, open Dev Tools with `AL T+ CMD + I` or `View -> Developer -> Developer Tools`.
 
-Vivamus feugiat molestie libero quis condimentum. Donec ut nisl quam. Aenean nec augue eu sapien tincidunt iaculis a ac mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce varius, mauris ac accumsan bibendum, nisl nisl tincidunt tellus, nec viverra justo nulla quis tellus. Suspendisse dapibus interdum eros, et fringilla risus imperdiet et. Praesent lobortis orci orci, eget condimentum purus fermentum non. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+Once there, it should look like this: 
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/n6j_2fu4.png)
+
+Now go to the Network tab, filter by `collect`, and click on each of the results:
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/_2d5776k.png)
+
+Here you will see a bunch of parameters that are being sent to Google Analytics. They may seem a bit cryptic, but mostly you just want to verify one of the HTTP requests is sending the data you send in the function calls. So click through and look for that. eg. If you send `Acme Clothing` product with `11.99` cost, you want to see that. If you want to know what each of the parameters means, we recommend using the Google Analytics Debugger extension (explained below).
+
+## 3.3 Verifying Transaction Requests (using Google Chrome Extension: Google Analytics Debugger)
+
+First go here and download the extension: [Google Analytics Debugger](https://chrome.google.com/webstore/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna?hl=en)
