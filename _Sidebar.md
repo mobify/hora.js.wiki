@@ -20,6 +20,7 @@
 
 * 3.1. [[Sending Transactions|Transactions#sending-transactions]]
 * 3.2. [[Verifying Transaction Requests (using DevTools)|Transactions#32-verifying-transaction-requests-using-devtools]]
+* 3.3. [[Verifying Transaction Requests (using Google Analytics Debugger)|Transactions#33-verifying-transaction-requests-using-google-analytics-debugger]]
 
 **4. [[Analytics|Analytics]]**
 
