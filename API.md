@@ -757,11 +757,11 @@ Container providing methods for sending transaction events.
 
 > **transactionId (string)** Transaction ID
 
-> affiliation (string) Affiliation name (usually the store name)
+> **affiliation (string)** Affiliation name (usually the store name)
 
-> transaction (object) Transaction data (order totals)
+> **transaction (object)** Transaction data (order totals)
 
-> transactionItems (array) Transaction items, each an object containing the product data
+> **transactionItems (array)** Transaction items, each an object containing the product data
 
 ```js
 Hora.transaction.send('1234', 'Acme Clothing', {
