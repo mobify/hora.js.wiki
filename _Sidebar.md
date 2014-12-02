@@ -105,6 +105,8 @@
  * 6.27.1. [[open|API#horaemailmebackopen]]
 * 6.28. [[reviews|API#horareviews]]
  * 6.28.1. [[read|API#horareviewsread]]
+* 6.29. [[transaction|API#horatransaction]]
+ * 6.29.1. [[send|API#horatransactionsend]]
 
 **[[Hora.js Developers|Hora.js-Developers]]**
 
