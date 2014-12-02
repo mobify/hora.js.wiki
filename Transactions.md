@@ -54,7 +54,7 @@ Hora.sendTransaction(
 
 ## 3.2. Verifying Transaction Requests (using DevTools)
 
-First go to the page you want to verify. Once you are there, open Dev Tools with `AL T+ CMD + I` or `View -> Developer -> Developer Tools`.
+First go to the page you want to verify. Once you are there, open Dev Tools with `ALT + CMD + I` or `View -> Developer -> Developer Tools`.
 
 Once there, it should look like this: 
 ![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/n6j_2fu4.png)
