@@ -65,9 +65,9 @@ Now go to the Network tab, filter by `collect`, and click on each of the results
 
 Here you will see a bunch of parameters that are being sent to Google Analytics. They may seem a bit cryptic, but mostly you just want to verify one of the HTTP requests is sending the data you send in the function calls. So click through and look for that. eg. If you send an order total of `11.99` with a store name of `Acme Clothing`, you want to see that. If you want to know what each of the parameters means, we recommend using the Google Analytics Debugger extension (explained below).
 
-## 3.3 Verifying Transaction Requests (using Google Chrome Extension: Google Analytics Debugger)
+## 3.3 Verifying Transaction Requests (using Google Analytics Debugger)
 
-First go here and download the extension: [Google Analytics Debugger](https://chrome.google.com/webstore/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna?hl=en)
+First go here and download the Google Chrome extension: [Google Analytics Debugger](https://chrome.google.com/webstore/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna?hl=en)
 
 When you've installed that extension. Click the icon in the top right of the browser to enable it:
 
