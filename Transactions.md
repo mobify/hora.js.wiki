@@ -68,3 +68,11 @@ Here you will see a bunch of parameters that are being sent to Google Analytics.
 ## 3.3 Verifying Transaction Requests (using Google Chrome Extension: Google Analytics Debugger)
 
 First go here and download the extension: [Google Analytics Debugger](https://chrome.google.com/webstore/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna?hl=en)
+
+When you've installed that extension. Click the icon in the top right of the browser to enable it:
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/qrq3sowm.png)
+
+Then go to the page you'd like to verify, and let the transaction send. You should see the nicely formatted data show up in your DevTools console log.
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/xgzlm2it.png)
