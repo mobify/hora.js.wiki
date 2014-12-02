@@ -746,3 +746,61 @@ Triggered when the reviews have been read.
 ```js
 Hora.reviews.read('PLP');
 ```
+
+### Hora.transaction
+
+Container providing methods for sending transaction events.
+
+### Hora.transaction.send
+
+> Hora.transaction.send(transactionId, affiliation, transaction, transactionItems)  ⇒ null
+
+> transactionId (string) Transaction ID
+
+> affiliation (string) Affiliation name (usually the store name)
+
+> transaction (object) Transaction data (order totals)
+
+> transactionItems (array) Transaction items, each an object containing the product data
+
+```js
+Hora.transaction.send('1234', 'Acme Clothing', {
+    revenue: 11.99,
+    shipping: 5,
+    tax: 1.29
+}, []);
+```
+
+```js
+Hora.sendTransaction(
+    '1234',
+    'Acme Clothing',
+    {
+        revenue: 11.99,
+        shipping: 5,
+        tax: 1.29
+    },
+    [
+        {
+            name: 'Fluffy Pink Bunnies',
+            sku: 'DD23444',
+            category: 'Party Toys',
+            price: 11.99,
+            quantity: 1
+        },
+        {
+            name: 'Fluffy Ducks',
+            sku: 'DD23445',
+            category: 'Party Toys',
+            price: 11.99,
+            quantity: 1
+        },
+        {
+            name: 'Fluffy Snails',
+            sku: 'DD23446',
+            category: 'Party Toys',
+            price: 11.99,
+            quantity: 1
+        }
+    ]); 
+```
