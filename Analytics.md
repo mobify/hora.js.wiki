@@ -48,15 +48,15 @@ In Google Analytics, you can apply one or more of these segments to compare data
 
 Events will come into Google Analytics in the following format: **Category > Action > Label > Value**
 
-ie. If the first swipe on a PDP carousel is on slide #4, it will show up as: **Carousel - PDP > First Swipe > Slide #4**
+ie. If the first swipe on a PDP carousel is on slide #4, it will show up as: **Carousel - PDP > First Swipe Slide #4**
 
 eg. Cart > Add item
 
 eg. Checkout > Navigate
 
-eg. Filters - PLP > Change > Size
+eg. Filters - PLP > Change: Size
 
-eg. Orientation > Change > Landscape to Portrait 
+eg. Orientation > Change Landscape to Portrait 
 
 <table>
     <thead>
@@ -97,10 +97,9 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>Orientation</td>
 
-            <td><span style="color: rgb(0,51,102);">Change</span></td>
+            <td><span style="color: rgb(0,51,102);">Change Landscape to Portrait, Change Portrait to Landscape</span></td>
 
-            <td><span style="color: rgb(0,51,102);">Landscape to Portrait,
-            Portrait to Landscape</span></td>
+            <td></td>
 
             <td>N</td>
 
@@ -114,10 +113,10 @@ eg. Orientation > Change > Landscape to Portrait
                 <p>X = Home, PDP, Related</p>
             </td>
 
-            <td>First Swipe, First Click, First Icon, First Zoom, Slide,
-            Click, Icon, Zoom</td>
+            <td>First Swipe Slide #n, First Click Slide #n, First Icon Slide #n, First Zoom Slide #n, Move Slide #n ,
+            Click Slide #n, Icon Slide #n, Zoom Slide #n</td>
 
-            <td>Slide #1 to Slide #n</td>
+            <td></td>
 
             <td>Y</td>
 
@@ -131,7 +130,7 @@ eg. Orientation > Change > Landscape to Portrait
 
             <td>Load, View All Items</td>
 
-            <td>1 Total</td>
+            <td></td>
 
             <td>N, Y</td>
 
@@ -177,9 +176,9 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>Scroll</td>
 
-            <td>Up, Down, Top, Bottom</td>
+            <td>Up: (content title), Down: (content title), Top: (content title), Bottom: (content title)</td>
 
-            <td>(content title)</td>
+            <td></td>
 
             <td>Y</td>
 
@@ -189,9 +188,9 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>Error</td>
 
-            <td>Generic, Console, Alert, Unsuccessful Submission, Unsuccessful Add to Cart, Unsuccessful Place Order</td>
+            <td>Generic: (error message), Console: (error message), Alert: (error message), Unsuccessful Submission: (error message), Unsuccessful Add to Cart: (error message), Unsuccessful Place Order: (error message)</td>
 
-            <td>(error message)</td>
+            <td></td>
 
             <td>N</td>
 
@@ -201,9 +200,9 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>&nbsp;</td>
 
-            <td>Page Not Found*</td>
+            <td>Page Not Found: (url)</td>
 
-            <td>(url)</td>
+            <td></td>
 
             <td>&nbsp;</td>
 
@@ -271,9 +270,9 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>&nbsp;</td>
 
-            <td>Change Quantity*</td>
+            <td>Increase Quantity, Decrease Quantity</td>
 
-            <td>Increase, Decrease</td>
+            <td></td>
 
             <td>Y</td>
 
@@ -299,10 +298,10 @@ eg. Orientation > Change > Landscape to Portrait
             <td>&nbsp;</td>
 
             <td>
-                <p>Change: X (X = Size, Color, Brand, etc)</p>
+                <p>Change: X (X = Size, Color, Brand, etc) - (amount)</p>
             </td>
 
-            <td>(amount)</td>
+            <td></td>
 
             <td>Y</td>
 
@@ -436,9 +435,9 @@ eg. Orientation > Change > Landscape to Portrait
                 <p>Product View</p>
             </td>
 
-            <td>Change</td>
+            <td>Change List View to Grid View, Change Grid View to List View</td>
 
-            <td>List View to Grid View, Grid View to List View</td>
+            <td></td>
 
             <td>N</td>
 
@@ -448,10 +447,9 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>Reviews*</td>
 
-            <td>Scroll to Reviews, Read Review, Click Review</td>
+            <td>Scroll to Reviews in X Seconds, Read Review in X Seconds, Click Review in X Seconds</td>
 
-            <td>10 Seconds, 30 Seconds, 60 Seconds, More Than 60
-            Seconds</td>
+            <td></td>
 
             <td>N</td>
 
@@ -459,11 +457,11 @@ eg. Orientation > Change > Landscape to Portrait
         </tr>
 
         <tr>
-            <td>Checkout*</td>
+            <td>Checkout</td>
 
-            <td>Start</td>
+            <td>Start From Click On PDP, Start From Click On Cart, Start From Click On Mini-Cart</td>
 
-            <td>Click From PDP, Click From Cart, Click From Mini-Cart</td>
+            <td></td>
 
             <td>Y</td>
 
@@ -473,9 +471,9 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>&nbsp;</td>
 
-            <td>Fill In Address</td>
+            <td>Fill In Address Line 1, Fill In Address Line 2, Fill In Address Line 3</td>
 
-            <td>Line 1, Line 2, Line 3</td>
+            <td></td>
 
             <td>Y</td>
 
@@ -488,7 +486,7 @@ eg. Orientation > Change > Landscape to Portrait
             <td><span>Same Billing and Shipping Address, Click CC
             Autoselector</span></td>
 
-            <td><span>Yes, No</span></td>
+            <td><span></span></td>
 
             <td>Y</td>
 
