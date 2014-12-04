@@ -114,14 +114,13 @@ eg. Orientation > Change > Landscape to Portrait
                 <p>X = Home, PDP, Related</p>
             </td>
 
-            <td>First Swipe, First Click, First Icon, First Zoom, Slide,
-            Click, Icon, Zoom</td>
+            <td>Swipe, Move, Click, Icon, Zoom</td>
 
             <td>Slide #1 to Slide #n</td>
 
             <td>Y</td>
 
-            <td>&nbsp;</td>
+            <td>metric15 (Custom 1): 0 or 1 (1 = first item)</td>
         </tr>
 
         <tr>
@@ -243,7 +242,7 @@ eg. Orientation > Change > Landscape to Portrait
         <tr>
             <td>&nbsp;</td>
 
-            <td>Add Item, Add Item After View All Carousel Items</td>
+            <td>Add Item</td>
 
             <td>Fixed Click from PDP, Fixed Click from PLP, Fixed Click
             from Cart, Static Click from PDP, Static Click from PLP, Static
@@ -251,7 +250,7 @@ eg. Orientation > Change > Landscape to Portrait
 
             <td>Y</td>
 
-            <td>&nbsp;</td>
+            <td>metric15 (Custom 1): 0 or 1 (1 = viewed all product gallery slides)</td>
         </tr>
 
         <tr>
