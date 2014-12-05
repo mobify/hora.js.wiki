@@ -128,7 +128,7 @@ eg. Orientation > Change > Landscape to Portrait
                 <p>&nbsp;</p>
             </td>
 
-            <td>Load, View All Items</td>
+            <td>Load, View All Slides</td>
 
             <td>1 Total</td>
 
