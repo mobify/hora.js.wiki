@@ -495,3 +495,47 @@ eg. Orientation > Change > Landscape to Portrait
         </tr>
     </tbody>
 </table>
+
+## Create your own segments
+
+Let's say you want to create your own segment. What you need to do is go to **Audience -> Overview** and you should see this:
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/n6_3b9pp.png)
+
+Click on **Add Segment**. You will see a list of existing segments, but for now click the **New Segment** button on the top left:
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/qid_7qz5.png)
+
+When you are there, give the segment a title in the form: **Insights - Something Descriptive Here**. Then go to the **Sequences** area:
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/7oq-qqib.png)
+
+Here, type **event** to find the most used dimensions: Event Category, Event Action, and Event Label. 
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/d0sve5fm.png)
+
+Let's say the Event Category *exactly matches* Cart, then click **AND**:
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/5unz3-us.png)
+
+Then let's choose Event Action *exactly matches* Add Item. Now this is pretty good, because we can see how many times an item has been added to cart. But let's say we want to know if they first viewed all the carousel slides. Well that event happens to have a Custom Metric 1 to signify that. In this case, 1 means all carousel slides were viewed, and 0 means they were not. Think of 1 as true, and 0 as false. So let's do that:
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/clkfj_96.png)
+
+And let's use *per hit = 1*:
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/7u0prep9.png)
+
+Now click **Save** below.
+
+You will notice the segment we created is completely flat. 
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/1m1ywtor.png)
+
+That's because it shows the graph in comparison to other segments, and we are including **All Sessions**. So let's remove that. 
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/n831iys5.png)
+
+Now we can see it on the graph: 
+
+![ss](https://dl.dropboxusercontent.com/spa/86b2hib1ynrax3b/5573rfzs.png)
