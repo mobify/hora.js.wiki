@@ -4,7 +4,7 @@ When you've installed Hora.js and start trigger events, the data is sent to Goog
 
 ## Download
 
-In order to get started analyzing the data, click this link to import the up-to-date dashboard and segments into your Google Analytics project: [https://www.google.com/analytics/web/template?uid=Ah537vCBSW6tNLDi_yAy6A](https://www.google.com/analytics/web/template?uid=Ah537vCBSW6tNLDi_yAy6A)
+In order to get started analyzing the data, click this link to import the up-to-date dashboard and segments into your Google Analytics project: [https://www.google.com/analytics/web/template?uid=xu7yIXP9RFizHHFTrDajJw](https://www.google.com/analytics/web/template?uid=xu7yIXP9RFizHHFTrDajJw)
 
 ## Dashboard
 
