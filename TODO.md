@@ -6,7 +6,7 @@ Cart - Add Item
 * dimension15: View All Carousel Slides
 * dimension16: Zoom on Main Photo
 * dimension17: Read Reviews
-* metric15: 60 seconds
+* metric15: Time on Page (in seconds) - 60
 
 PLP - Filter 
 * metric15: How Many Paginations - 6
