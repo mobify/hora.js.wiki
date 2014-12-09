@@ -3,6 +3,6 @@ Welcome fellow Hora.js developer :)
 ### Update the README with the Wiki Home:
 
 ```
-Find: \[(.*)\|(.*)\]\]
+Find: \[\[(.*)\|(.*)\]\]
 Replace: [$1](https://github.com/mobify/hora.js/wiki/$2)
 ```
