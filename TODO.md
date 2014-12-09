@@ -19,8 +19,8 @@ Cat: View PDP
 * Action: View
 * Label: Came From (PLP, PDP - Related Products, PDP - Suggested Products, Multi-PDP, Home)
 * dimension15: Filter
+* dimension16: View All Related Products
 * metric15: Page #
-* dimension17: View All Related Products
 
 
 
