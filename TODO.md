@@ -14,7 +14,6 @@ PLP - Filter
 
 Cart - Remove Item
 * dimension15: Add Item to Cart Before
-* dimension16: 
 
 Cat: View PDP
 * Action: View
