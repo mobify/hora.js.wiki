@@ -12,7 +12,7 @@ Hora.transaction.send('1234', 'Acme Clothing', {
 }, []);
 ```
 
-See the [[definition of Hora.sendTransaction here|API#horasendtransaction]].
+See the [[definition of Hora.transaction.send here|API#horatransaction]].
 
 Lets go over these parameters. The first parameter, `'1234'`, is the order ID. The second parameter, `'Acme Clothing'`, is the store name. The third parameter is the object with the data for the order totals. The fourth parameter is the array of product data.
 
