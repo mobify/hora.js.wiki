@@ -5,7 +5,7 @@ Hora.js makes it easy to send transaction data to Google Analytics.
 To send a transaction with no product data:
 
 ```js
-Hora.sendTransaction('1234', 'Acme Clothing', {
+Hora.transaction.send('1234', 'Acme Clothing', {
     revenue: 11.99,
     shipping: 5,
     tax: 1.29
@@ -19,7 +19,7 @@ Lets go over these parameters. The first parameter, `'1234'`, is the order ID. T
 To send a transaction with product data:
 
 ```js
-Hora.sendTransaction(
+Hora.transaction.send(
     '1234',
     'Acme Clothing',
     {
