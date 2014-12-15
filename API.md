@@ -772,7 +772,7 @@ Hora.transaction.send('1234', 'Acme Clothing', {
 ```
 
 ```js
-Hora.sendTransaction(
+Hora.transaction.send(
     '1234',
     'Acme Clothing',
     {
