@@ -767,7 +767,8 @@ Container providing methods for sending transaction events.
 Hora.transaction.send('1234', 'Acme Clothing', {
     revenue: 11.99,
     shipping: 5,
-    tax: 1.29
+    tax: 1.29,
+    currency: 'USD'
 }, []);
 ```
 
@@ -778,7 +779,8 @@ Hora.transaction.send(
     {
         revenue: 11.99,
         shipping: 5,
-        tax: 1.29
+        tax: 1.29,
+        currency: 'USD'
     },
     [
         {
