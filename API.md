@@ -57,6 +57,115 @@ $(window).on('orientationchange', function() {
 });
 ```
 
+### Hora.action
+
+Container providing methods for sending events that signify an action on a particular element. 
+
+#### Migrating from Hora 1.1.0
+
+In Hora v1.1.0, the Hora object had containers for many different elements. These containers each contained functions to send events for those elements.
+
+For example, to send an event signifying that the breadcrumb had been clicked, you would use:
+
+```js
+Hora.breadcrumb.click();
+```
+
+Most of these containers have been removed from v2.0.0. You should now use Hora.action to send events for these objects.
+
+If you want to send these events, they map from v1.1.0 to v2.0.0 as follows:
+
+```
+Hora.search.toggle() --> Hora.action.toggle('Search')
+
+Hora.newsletter.click() --> Hora.action.click('Newsletter')
+
+Hora.pagination.click() --> Hora.action.click('Pagination')
+
+Hora.footer.click() --> Hora.action.click('Footer')
+
+Hora.breadcrumb.click() --> Hora.action.click('Breadcrumb')
+
+Hora.backToTop.click() --> Hora.action.click('Back To Top')
+
+Hora.sidebar.open(title) --> Hora.action.open('Sidebar - ' + title)
+Hora.sidebar.close(title) --> Hora.action.close('Sidebar - ' + title)
+
+Hora.sizeGuide.open(title) --> Hora.action.open('Size Guide - ' + title)
+
+Hora.filter.toggle(title) --> Hora.action.toggle('Filter - ' + title)
+Hora.filter.change(title, type, amount) --> Hora.action.change(???)
+
+Hora.color.change(title) --> Hora.action.change('Color - ' + title)
+
+Hora.emailFriend.open(title) --> Hora.action.open('Email Friend - ' + title)
+
+Hora.emailBack.open(title) --> Hora.action.open('Email Me Back - ' + title)
+
+// The following are not supported by Hora.action; use Hora.send instead
+
+Hora.navigation.click(menuTitle, itemTitle) --> Hora.send('Navigation - ' + menuTitle, 'Click', itemTitle)
+
+Hora.quantity.change(title, amount) --> Hora.send('Quantity - ' + title, 'Change', null, amount)
+
+Hora.size.change(title, amount) --> Hora.send('Size - ' + title, 'Change', null, amount)
+
+Hora.minicart.toggle() --> Hora.action.toggle('Mini-Cart')
+Hora.minicart.enableEdit() --> Hora.send('Mini-Cart', 'Enable Edit')
+Hora.minicart.disableEdit() --> Hora.send('Mini-Cart', 'Disable Edit')
+Hora.minicart.changeQuantity(amount) --> Hora.quantity.change('Mini-Cart', amount)
+
+Hora.cart.addItem() --> Hora.send('Cart', 'Add Item', 'None', 0)
+Hora.cart.removeItem() --> Hora.send('Cart', 'Remove Item', 'None', 0)
+
+Hora.checkout.start(message) --> Hora.send('Checkout', 'Start', message)
+
+Hora.review.read(title) --> Hora.send('Review - ' + title, 'Read')
+```
+
+Still using Hora v1.1.0? You can see the old API here. LINK
+
+
+### Hora.action.click
+
+> Hora.action.click(title)  ⇒ null
+
+Signifies that an element, specified by `title`, has been clicked.
+
+```js
+$('.c-breadcrumbs').click(function() {
+    Hora.action.click('Breadcrumb');
+});
+```
+
+### Hora.action.toggle
+
+> Hora.action.toggle(title)  ⇒ null
+
+Signifies that an element, specified by `title`, has been toggled.
+
+```js
+$('.js-toggle-search').click(function() {
+    Hora.action.toggle('Search');
+});
+```
+
+### Hora.action.change
+
+> Hora.action.change(title)  ⇒ null
+
+
+### Hora.action.open
+
+> Hora.action.open(title)  ⇒ null
+
+
+### Hora.action.close
+
+> Hora.action.close(title)  ⇒ null
+
+
+
 ### Hora.carousel
 
 Container providing methods for sending carousel events.
@@ -81,7 +190,7 @@ Hora.carousel.load('PDP', $productGallery.find('.js-scooch-item').length);
 
 > Hora.carousel.slide(title, currentSlide)  ⇒ null
 
-Triggered when a carousel done a slide.
+Triggered when a carousel has moved to a new slide.
 
 ```js
 var $productGallery = $('.js-productDetail__gallery');
@@ -141,32 +250,11 @@ $productGallery.find('.js-scooch-item a').on('touchstart', function() {
 });
 ```
 
-### Hora.carousel.arrowClick
+### Hora.carousel.iconClick
 
-> Hora.carousel.arrowClick(title, currentSlide, direction)  ⇒ null
+> Hora.carousel.iconClick(title, currentSlide, direction)  ⇒ null
 
-Triggered when a carousel item has been clicked.
-
-```js
-var $productGallery = $('.js-productDetail__gallery');
-
-var productGalleryScooch = $productGallery.scooch({
-    ...
-});
-
-$productGallery.find('a.js-prev, a.js-next').on('touchstart', function() {
-    var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
-    var direction = $(this).hasClass('js-next') ? 'next' : 'prev';
-
-    Hora.carousel.arrowClick('PDP', currentSlide, direction);
-});
-```
-
-### Hora.carousel.arrowClick
-
-> Hora.carousel.arrowClick(title, currentSlide, direction)  ⇒ null
-
-Triggered when a carousel item has been clicked.
+Triggered when the icons are used to move between slides.
 
 ```js
 var $productGallery = $('.js-productDetail__gallery');
@@ -179,7 +267,7 @@ $productGallery.find('a.js-prev, a.js-next').on('touchstart', function() {
     var currentSlide = $productGallery.find('.js-scooch-item.scooch--active').index() + 1;
     var direction = $(this).hasClass('js-next') ? 'next' : 'prev';
 
-    Hora.carousel.arrowClick('PDP', currentSlide, direction);
+    Hora.carousel.iconClick('PDP', currentSlide, direction);
 });
 ```
 
@@ -235,278 +323,6 @@ var productInfoScooch = $productInfo.scooch({
 });
 ```
 
-### Hora.cart
-
-Container providing methods for sending cart events.
-
-### Hora.cart.addItem
-
-> Hora.cart.addItem(position = null)  ⇒ null
-
-> position = Fixed Click from PDP, Fixed Click from PLP, Fixed Click from Cart, Static Click from PDP, Static Click from PLP, Static Click from Cart, Click from Mini-Cart
-
-Triggered when a cart item has been added. 
-
-**Note:** If there are carousels setup, and all slides have been viewed, this will send an "Cart > Add Item After View All Carousel Items" event. Otherwise it will send a "Cart > Add Item" event.
-
-```js
-Ply.core.listen('addToCart', function() {
-    Hora.cart.addItem();
-});
-```
-
-### Hora.cart.removeItem
-
-> Hora.cart.removeItem(position = null)  ⇒ null
-
-> position = Fixed Click from PDP, Fixed Click from PLP, Fixed Click from Cart, Static Click from PDP, Static Click from PLP, Static Click from Cart, Click from Mini-Cart
-
-Triggered when a cart item has been removed. 
-
-**Note:** If there are carousels setup, and all slides have been viewed, this will send an "Cart > Add Item After View All Carousel Items" event. Otherwise it will send a "Cart > Add Item" event.
-
-```js
-Ply.core.listen('removeFromCart', function() {
-    Hora.cart.removeItem();
-});
-```
-
-### Hora.minicart
-
-Container providing methods for sending mini-cart events.
-
-### Hora.minicart.toggle
-
-> Hora.minicart.toggle()  ⇒ null
-
-Triggered when the mini-cart has been toggled (shown/hidden).
-
-```js
-$('.js-mini-cart__toggle').click(function() {
-    Hora.minicart.toggle();
-});
-```
-
-Container providing methods for sending mini-cart events.
-
-### Hora.minicart.enableEdit
-
-> Hora.minicart.enableEdit()  ⇒ null
-
-Triggered when the mini-cart editing has been enabled.
-
-```js
-Ply.core.listen('cartEditEnabled', function() {
-    Hora.minicart.enableEdit();
-});
-```
-
-### Hora.minicart.disableEdit
-
-> Hora.minicart.disableEdit()  ⇒ null
-
-Triggered when the mini-cart editing has been disabled.
-
-```js
-Ply.core.listen('cartEditDisabled', function() {
-    Hora.minicart.enableEdit();
-});
-```
-
-### Hora.minicart.changeQuantity
-
-> Hora.minicart.changeQuantity()  ⇒ null
-
-> type = Increase, Decrease
-
-Triggered when the mini-cart item quantity has been changed.
-
-```js
-Ply.core.listen('quantityChanged', function() {
-    var type = newQuantity > oldQuantity ? 'Increase' : 'Decrease';
-
-    Hora.minicart.changeQuantity(type);
-});
-```
-
-### Hora.search
-
-Container providing methods for sending search events.
-
-### Hora.search.toggle
-
-Container providing methods for sending search events.
-
-> Hora.search.toggle()  ⇒ null
-
-Triggered when the search has been toggled (shown/hidden).
-
-```js
-$('.js-toggle-search').click(function() {
-    Hora.search.toggle();
-});
-```
-
-### Hora.newsletter
-
-Container providing methods for sending newsletter events.
-
-### Hora.newsletter.click
-
-> Hora.newsletter.click()  ⇒ null
-
-Triggered when the newsletter has been clicked with anywhere.
-
-```js
-$('.c-newsletter').click(function() {
-    Hora.newsletter.click();
-});
-```
-
-### Hora.pagination
-
-Container providing methods for sending pagination events.
-
-### Hora.pagination.click
-
-> Hora.pagination.click()  ⇒ null
-
-Triggered when the pagination has been clicked with anywhere.
-
-```js
-$('.c-pagination').click(function() {
-    Hora.pagination.click();
-});
-```
-
-### Hora.footer
-
-Container providing methods for sending footer events.
-
-### Hora.footer.click
-
-> Hora.footer.click()  ⇒ null
-
-Triggered when the footer has been clicked with anywhere.
-
-```js
-$('.c-social, .t-footer__links').click(function() {
-    Hora.footer.click();
-});
-```
-
-### Hora.breadcrumb
-
-Container providing methods for sending breadcrumb events.
-
-### Hora.breadcrumb.click
-
-> Hora.breadcrumb.click()  ⇒ null
-
-Triggered when the breadcrumb has been clicked with anywhere.
-
-```js
-$('.c-breadcrumbs').click(function() {
-    Hora.breadcrumb.click();
-});
-```
-
-### Hora.backToTop
-
-Container providing methods for sending backToTop events.
-
-### Hora.backToTop.click
-
-> Hora.backToTop.click()  ⇒ null
-
-Triggered when the backToTop has been clicked.
-
-```js
-$('.c-back-to-top a').click(function() {
-    Utils.scroll(document.body, 'scrollTop', 0, 300);
-
-    Hora.backToTop.click();
-
-    return false;
-});
-```
-
-### Hora.sidebar
-
-Container providing methods for sending sidebar events.
-
-### Hora.sidebar.open
-
-> Hora.sidebar.open()  ⇒ null
-
-Triggered when the sidebar has been clicked with anywhere.
-
-```js
-$('.c-sidebars').click(function() {
-    Hora.sidebar.open();
-});
-```
-
-### Hora.sidebar.close
-
-> Hora.sidebar.close()  ⇒ null
-
-Triggered when the sidebar has been clicked with anywhere.
-
-```js
-$('.c-sidebars').click(function() {
-    Hora.sidebar.close();
-});
-```
-
-### Hora.sideGuide
-
-Container providing methods for sending side guide events.
-
-### Hora.sideGuide.open
-
-> Hora.sideGuide.open()  ⇒ null
-
-Triggered when the side guide has been opened.
-
-```js
-$('.js-size-guide').on('click', function(e) {
-    Hora.sizeGuide.open('PDP');
-});
-```
-
-### Hora.filters
-
-Container providing methods for sending filter events.
-
-### Hora.filters.toggle
-
-> Hora.filters.toggle()  ⇒ null
-
-Triggered when the filters has been toggled.
-
-```js
-$('.js-filter-results-button').on('click', function() {
-    Hora.filters.toggle('PLP');
-});
-```
-
-### Hora.pagination
-
-Container providing methods for sending pagination events.
-
-### Hora.pagination.click
-
-> Hora.pagination.click()  ⇒ null
-
-Triggered when the pagination has been click.
-
-```js
-$('.c-pagination').click(function() {
-    Hora.pagination.click();
-});
-```
-
 ### Hora.error
 
 Container providing methods for sending error events.
@@ -520,19 +336,7 @@ Container providing methods for sending error events.
 Triggered when any generic error happens.
 
 ```js
-Hora.error.alert(message);
-```
-
-### Hora.error.console
-
-> Hora.error.console(message = null)  ⇒ null
-
-> message = Undefined x variable
-
-Triggered when a console error happens.
-
-```js
-Hora.error.console(message);
+Hora.error.generic(message);
 ```
 
 ### Hora.error.alert
@@ -545,42 +349,6 @@ Triggered when a alert happens.
 
 ```js
 Hora.error.alert(message);
-```
-
-### Hora.error.unsuccessfulSubmission
-
-> Hora.error.unsuccessfulSubmission(reason = null)  ⇒ null
-
-> reason = Invalid Email Address
-
-Triggered when an unsuccessfull submission happens.
-
-```js
-Hora.error.unsuccessfulSubmission(reason);
-```
-
-### Hora.error.unsuccessfulAddToCart
-
-> Hora.error.unsuccessfulAddToCart(reason = null)  ⇒ null
-
-> reason = Out of Stock
-
-Triggered when an unsuccessfull add to cart happens.
-
-```js
-Hora.error.unsuccessfulAddToCart(reason);
-```
-
-### Hora.error.unsuccessfulPlaceOrder
-
-> Hora.error.unsuccessfulPlaceOrder(reason = null)  ⇒ null
-
-> reason = Invalid Email Address
-
-Triggered when an unsuccessfull order happens.
-
-```js
-Hora.error.unsuccessfulPlaceOrder(reason);
 ```
 
 ### Hora.scroll
@@ -633,176 +401,4 @@ Triggered when the scroll position hits the bottom of some element.
 
 ```js
 Hora.scroll.bottom('PLP');
-```
-
-### Hora.color
-
-Container providing methods for sending color events.
-
-### Hora.color.change
-
-> Hora.color.change(title = null)  ⇒ null
-
-> title = PLP
-
-Triggered when a color change happens.
-
-```js
-Hora.color.change('PLP');
-```
-
-### Hora.quantity
-
-Container providing methods for sending quantity events.
-
-### Hora.quantity.change
-
-> Hora.quantity.change(title = null)  ⇒ null
-
-> title = PLP
-
-Triggered when a quantity change happens.
-
-```js
-Hora.quantity.change('PLP');
-```
-
-### Hora.size
-
-Container providing methods for sending size events.
-
-### Hora.size.change
-
-> Hora.size.change(title = null)  ⇒ null
-> title = PLP
-
-Triggered when a size change happens.
-
-```js
-Hora.size.change('PLP');
-```
-
-### Hora.navigation
-
-Container providing methods for sending navigation events.
-
-### Hora.navigation.click
-
-> Hora.navigation.click(menuTitle, itemTitle)  ⇒ null
-
-> menuTitle = Top Nav
-
-> itemTitle = Womens
-
-Triggered when a navigation click happens. 
-
-```js
-Hora.navigation.click('Top Nav', 'Womens');
-```
-
-### Hora.emailFriend
-
-Container providing methods for sending email friend events.
-
-### Hora.emailFriend.open
-
-> Hora.emailFriend.open(title = null)  ⇒ null
-> title = PLP
-
-Triggered when the email friend model is opened.
-
-```js
-Hora.emailFriend.open('PLP');
-```
-
-### Hora.emailMeBack
-
-Container providing methods for sending email me back events.
-
-### Hora.emailMeBack.open
-
-> Hora.emailMeBack.open(title = null)  ⇒ null
-
-> title = PLP
-
-Triggered when the email me back model is opened.
-
-```js
-Hora.emailMeBack.open('PLP');
-```
-
-### Hora.reviews
-
-Container providing methods for sending reviews events.
-
-### Hora.reviews.read
-
-> Hora.reviews.read(title = null)  ⇒ null
-
-> title = PLP
-
-Triggered when the reviews have been read.
-
-```js
-Hora.reviews.read('PLP');
-```
-
-### Hora.transaction
-
-Container providing methods for sending transaction events.
-
-### Hora.transaction.send
-
-> Hora.transaction.send(transactionId, affiliation, transaction, transactionItems)  ⇒ null
-
-> **transactionId (string)** Transaction ID
-
-> **affiliation (string)** Affiliation name (usually the store name)
-
-> **transaction (object)** Transaction data (order totals)
-
-> **transactionItems (array)** Transaction items, each an object containing the product data
-
-```js
-Hora.transaction.send('1234', 'Acme Clothing', {
-    revenue: 11.99,
-    shipping: 5,
-    tax: 1.29,
-    currency: 'USD'
-}, []);
-```
-
-```js
-Hora.transaction.send(
-    '1234',
-    'Acme Clothing',
-    {
-        revenue: 11.99,
-        shipping: 5,
-        tax: 1.29,
-        currency: 'USD'
-    },
-    [
-        {
-            name: 'Fluffy Pink Bunnies',
-            sku: 'DD23444',
-            category: 'Party Toys',
-            price: 11.99,
-            quantity: 1
-        },
-        {
-            name: 'Fluffy Ducks',
-            sku: 'DD23445',
-            category: 'Party Toys',
-            price: 11.99,
-            quantity: 1
-        },
-        {
-            name: 'Fluffy Snails',
-            sku: 'DD23446',
-            category: 'Party Toys',
-            price: 11.99,
-            quantity: 1
-        }
-    ]); 
 ```

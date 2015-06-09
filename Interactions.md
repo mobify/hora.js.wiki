@@ -4,62 +4,68 @@ Example 1:
 
 ```js
 $('.js-toggle-search').click(function() {
-    Hora.search.toggle();
-});
-
-$('.js-mini-cart__toggle').click(function() {
-    Hora.minicart.toggle();
+    Hora.action.toggle('Search');
 });
 
 $('.c-breadcrumbs').click(function() {
-    Hora.breadcrumb.click();
+    Hora.action.click('Breadcrumb');
 });
 
 $('.c-back-to-top a').click(function() {
-    Hora.backToTop.click();
+    Hora.action.click('Back To Top');
 });
 
 $('.c-newsletter').click(function() {
-    Hora.newsletter.click();
+    Hora.actions.click('Newsletter');
 });
 
 $('.c-social, .t-footer__links').click(function() {
-    Hora.footer.click();
+    Hora.action.click('Footer');
 });
 
 $('.c-pagination').click(function() {
-    Hora.pagination.click();
+    Hora.action.click('Pagination');
 });
-```
 
-| [View Source](../blob/master/examples/basic-interactions.js) |
-|-----|
-
-## 2.2. Tracking Sidebar Open/Close
-
-Example 2:
-
-```js
 var pikabu = new Pikabu({
     ...
     onOpened: function() {
-        Hora.sidebar.open('Primary');
+        Hora.action.open('Sidebar - Primary');
     },
     onClosed: function() {
-        Hora.sidebar.close('Primary');
+        Hora.action.close('Sidebar - Primary');
     }
 });
 ```
 
-## 2.3. Tracking Carousel Interactions
+| [View Action API](API#horaaction) |
+|-----|
+
+
+## 2.2. Tracking Carousel Interactions
+
+Example 2:
+
+```js
+var $carousel = $('.m-scooch').scooch();
+
+// send an event when the carousel loads and set up the carousel for tracking
+Hora.carousel.load('PDP', $carousel.find('.m-item').length);
+
+// send an event when the slide changes
+$carousel.on('afterSlide', function(e, prevIndex, newIndex) {
+    Hora.carousel.slide('PDP', newIndex);
+});
+
+
+```
+| [View Carousel API](API#horacarousel) |
+|-----|
+
+
+## 2.3. Tracking Accordion Interactions
 
 Example 3:
-
-TODO
-
-## 2.4. Tracking Accordion Interactions
-
-Example 4:
 
 ```js
 var $productInfo = $('.bellows');
@@ -88,14 +94,14 @@ Example 4:
 $('.js-site-categories .t-sidebar__category-title-wrapper').click(function() {
     var title = $(this).text().trim();
 
-    Hora.navigation.click('Primary Sidebar', title);
+    Hora.send('Navigation - Primary Sidebar', 'Click', title);
 });
 
 $('.js-site-categories .t-sidebar__sub-category-title').click(function() {
     var parentTitle = $(this).parents('.t-sidebar__category').find('.t-sidebar__category-title-wrapper').text().trim();
     var title = $(this).text().trim();
 
-    Hora.navigation.click('Primary Sidebar', parentTitle + ' > ' + title);
+    Hora.send('Navigation - Primary Sidebar', 'Click', parentTitle + ' > ' + title);
 });
 
 $('.js-site-categories .t-sidebar__sub-category-links a').click(function() {
@@ -103,6 +109,6 @@ $('.js-site-categories .t-sidebar__sub-category-links a').click(function() {
     var parentTitle = $(this).parents('.t-sidebar__subcategory').find('.t-sidebar__sub-category-title').text().trim();
     var title = $(this).text().trim();
 
-    Hora.navigation.click('Primary Sidebar', parentParentTitle + ' > ' + parentTitle + ' > ' + title);
+    Hora.send('Navigation - Primary Sidebar', 'Click', parentParentTitle + ' > ' + parentTitle + ' > ' + title);
 });
 ```
