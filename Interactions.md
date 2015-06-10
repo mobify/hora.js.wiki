@@ -38,7 +38,7 @@ var pikabu = new Pikabu({
 });
 ```
 
-| [View Action API](API#horaaction) |
+| [View Action API](https://github.com/mobify/hora.js/wiki/API#horaaction) |
 |-----|
 
 
@@ -59,7 +59,7 @@ $carousel.on('afterSlide', function(e, prevIndex, newIndex) {
 
 
 ```
-| [View Carousel API](API#horacarousel) |
+| [View Carousel API](https://github.com/mobify/hora.js/wiki/API#horacarousel) |
 |-----|
 
 
