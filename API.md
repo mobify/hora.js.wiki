@@ -75,55 +75,41 @@ Most of these containers have been removed from v2.0.0. You should now use Hora.
 
 If you want to send these events, they map from v1.1.0 to v2.0.0 as follows:
 
-```
-Hora.search.toggle() --> Hora.action.toggle('Search')
+v1.1.0 | v2.0.0
+-------|-------
+Hora.search.toggle()            | Hora.action.toggle('Search')
+Hora.newsletter.click()         | Hora.action.click('Newsletter')
+Hora.pagination.click()         | Hora.action.click('Pagination')
+Hora.footer.click()             | Hora.action.click('Footer')
+Hora.breadcrumb.click()         | Hora.action.click('Breadcrumb')
+Hora.backToTop.click()          | Hora.action.click('Back To Top')
+Hora.sidebar.open(title)        | Hora.action.open('Sidebar - ' + title)
+Hora.sidebar.close(title)       | Hora.action.close('Sidebar - ' + title)
+Hora.sizeGuide.open(title)      | Hora.action.open('Size Guide - ' + title)
+Hora.color.change(title)        | Hora.action.change('Color - ' + title)
+Hora.emailFriend.open(title)    | Hora.action.open('Email Friend - ' + title)
+Hora.emailBack.open(title)      | Hora.action.open('Email Me Back - ' + title)
 
-Hora.newsletter.click() --> Hora.action.click('Newsletter')
 
-Hora.pagination.click() --> Hora.action.click('Pagination')
+The following are not supported by Hora.action; use Hora.send instead
 
-Hora.footer.click() --> Hora.action.click('Footer')
+v1.1.0 | v2.0.0
+-------|-------
+Hora.filter.change(title, type, amount)     | Hora.send('Filter - ' + title, 'Change: ' + type, amount)
+Hora.filter.toggle(title)                   | Hora.action.toggle('Filter - ' + title)
+Hora.navigation.click(menuTitle, itemTitle) | Hora.send('Navigation - ' + menuTitle, 'Click', itemTitle)
+Hora.quantity.change(title, amount)         | Hora.send('Quantity - ' + title, 'Change', null, amount)
+Hora.size.change(title, amount)             | Hora.send('Size - ' + title, 'Change', null, amount)
+Hora.minicart.toggle()                      | Hora.action.toggle('Mini-Cart')
+Hora.minicart.enableEdit()                  | Hora.send('Mini-Cart', 'Enable Edit')
+Hora.minicart.disableEdit()                 | Hora.send('Mini-Cart', 'Disable Edit')
+Hora.minicart.changeQuantity(amount)        | Hora.quantity.change('Mini-Cart', amount)
+Hora.cart.addItem()                         | Hora.send('Cart', 'Add Item', 'None', 0)
+Hora.cart.removeItem()                      | Hora.send('Cart', 'Remove Item', 'None', 0)
+Hora.checkout.start(message)                | Hora.send('Checkout', 'Start', message)
+Hora.review.read(title)                     | Hora.send('Review - ' + title, 'Read')
 
-Hora.breadcrumb.click() --> Hora.action.click('Breadcrumb')
-
-Hora.backToTop.click() --> Hora.action.click('Back To Top')
-
-Hora.sidebar.open(title) --> Hora.action.open('Sidebar - ' + title)
-Hora.sidebar.close(title) --> Hora.action.close('Sidebar - ' + title)
-
-Hora.sizeGuide.open(title) --> Hora.action.open('Size Guide - ' + title)
-
-Hora.filter.toggle(title) --> Hora.action.toggle('Filter - ' + title)
-Hora.filter.change(title, type, amount) --> Hora.action.change(???)
-
-Hora.color.change(title) --> Hora.action.change('Color - ' + title)
-
-Hora.emailFriend.open(title) --> Hora.action.open('Email Friend - ' + title)
-
-Hora.emailBack.open(title) --> Hora.action.open('Email Me Back - ' + title)
-
-// The following are not supported by Hora.action; use Hora.send instead
-
-Hora.navigation.click(menuTitle, itemTitle) --> Hora.send('Navigation - ' + menuTitle, 'Click', itemTitle)
-
-Hora.quantity.change(title, amount) --> Hora.send('Quantity - ' + title, 'Change', null, amount)
-
-Hora.size.change(title, amount) --> Hora.send('Size - ' + title, 'Change', null, amount)
-
-Hora.minicart.toggle() --> Hora.action.toggle('Mini-Cart')
-Hora.minicart.enableEdit() --> Hora.send('Mini-Cart', 'Enable Edit')
-Hora.minicart.disableEdit() --> Hora.send('Mini-Cart', 'Disable Edit')
-Hora.minicart.changeQuantity(amount) --> Hora.quantity.change('Mini-Cart', amount)
-
-Hora.cart.addItem() --> Hora.send('Cart', 'Add Item', 'None', 0)
-Hora.cart.removeItem() --> Hora.send('Cart', 'Remove Item', 'None', 0)
-
-Hora.checkout.start(message) --> Hora.send('Checkout', 'Start', message)
-
-Hora.review.read(title) --> Hora.send('Review - ' + title, 'Read')
-```
-
-Still using Hora v1.1.0? You can see the old API here. LINK
+Still using Hora v1.1.0? [You can see the old API here.](https://github.com/mobify/hora.js/wiki/Home/beaccd754174b7bdaea27f1da19e45411d751138)
 
 
 ### Hora.action.click
@@ -154,16 +140,43 @@ $('.js-toggle-search').click(function() {
 
 > Hora.action.change(title)  ⇒ null
 
+Signifies that an element, specified by `title`, has been changed. If you need to send the changed value as well, use `Hora.send(title, 'Change', null, amount)`
+
+```js
+$('.js-color-changer').click(function() {
+    Hora.action.change('Color - PDP');
+});
+```
 
 ### Hora.action.open
 
 > Hora.action.open(title)  ⇒ null
 
+Signifies that an element, specified by `title`, has been opened.
+
+```js
+var pikabu = new Pikabu({
+    ...
+    onOpened: function() {
+        Hora.action.open('Sidebar - Primary');
+    }
+});
+```
 
 ### Hora.action.close
 
 > Hora.action.close(title)  ⇒ null
 
+Signifies that an element, specified by `title`, has been closed.
+
+```js
+var pikabu = new Pikabu({
+    ...
+    onClosed: function() {
+        Hora.action.close('Sidebar - Primary');
+    }
+});
+```
 
 
 ### Hora.carousel
