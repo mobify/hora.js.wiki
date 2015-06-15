@@ -14,7 +14,6 @@
 * 2.1. [[Basic Interactions|Interactions#21-basic-interactions]]
 * 2.2. [[Tracking Carousel Interactions|Interactions#22-tracking-carousel-interactions]]
 * 2.3. [[Tracking Accordion Interactions|Interactions#23-tracking-accordion-interactions]]
-* 2.4. [[Tracking Sidebar Interactions|Interactions#24-tracking-sidebar-interactions]]
 
 **3. [[Insights|Insights]]**
 

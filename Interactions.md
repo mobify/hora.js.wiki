@@ -85,30 +85,3 @@ $productInfo.bellows({
 
 Hora.accordion.load('PDP', $productInfo.find('.bellows__item').length);
 ```
-
-## 2.4. Tracking Sidebar Interactions
-
-Example 4:
-
-```js
-$('.js-site-categories .t-sidebar__category-title-wrapper').click(function() {
-    var title = $(this).text().trim();
-
-    Hora.send('Navigation - Primary Sidebar', 'Click', title);
-});
-
-$('.js-site-categories .t-sidebar__sub-category-title').click(function() {
-    var parentTitle = $(this).parents('.t-sidebar__category').find('.t-sidebar__category-title-wrapper').text().trim();
-    var title = $(this).text().trim();
-
-    Hora.send('Navigation - Primary Sidebar', 'Click', parentTitle + ' > ' + title);
-});
-
-$('.js-site-categories .t-sidebar__sub-category-links a').click(function() {
-    var parentParentTitle = $(this).parents('.t-sidebar__category').find('.t-sidebar__category-title-wrapper').text().trim();
-    var parentTitle = $(this).parents('.t-sidebar__subcategory').find('.t-sidebar__sub-category-title').text().trim();
-    var title = $(this).text().trim();
-
-    Hora.send('Navigation - Primary Sidebar', 'Click', parentParentTitle + ' > ' + parentTitle + ' > ' + title);
-});
-```
